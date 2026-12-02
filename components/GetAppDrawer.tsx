@@ -77,7 +77,7 @@ export default function GetAppDrawer({ isOpen, onClose }: Props) {
                 Scan. Tap. Open
               </h2>
               <p className="mt-4 max-w-xs text-white/90">
-                Just scan the QR code to download the Pluro app — and manage
+                Just scan the QR code to download the InsurBe app — and manage
                 your blocked account and insurance from your phone.
               </p>
 
@@ -108,7 +108,7 @@ export default function GetAppDrawer({ isOpen, onClose }: Props) {
 
                 <a
                   href="/pluro.apk"
-                  download="Pluro.apk"
+                  download="InsurBe.apk"
                   className="inline-flex items-center gap-2.5 rounded-xl border border-white/30 bg-black px-4 py-2 transition hover:scale-[1.03]"
                 >
                   <AndroidIcon className="h-6 w-7 text-[#3DDC84]" />
@@ -127,7 +127,7 @@ export default function GetAppDrawer({ isOpen, onClose }: Props) {
                     exit={{ opacity: 0 }}
                     className="mt-5 rounded-xl bg-white/15 px-4 py-2.5 text-sm"
                   >
-                    The iOS app is coming soon. Meanwhile, use Pluro on our website.
+                    The iOS app is coming soon. Meanwhile, use InsurBe on our website.
                   </motion.p>
                 )}
               </AnimatePresence>

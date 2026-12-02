@@ -16,27 +16,48 @@ export default function Footer() {
           {/* LOGO */}
           <Link href="/" className="flex items-center">
             <Image
-              src="/pluro-logo-v2.png"
-              alt="Pluro"
-              width={1731}
-              height={440}
-              className="h-8 w-auto object-contain"
+              src="/insurbe-blocked-account-logo.svg"
+              alt="InsurBe Blocked Account"
+              width={108}
+              height={52}
+              className="h-12 w-auto object-contain"
             />
           </Link>
 
           {/* COPYRIGHT */}
           <p className="text-sm text-gray-500 text-center md:text-left">
-            © 2026 <span className="font-semibold text-primary">PLURO</span>, a
-            brand of INSURBE GmbH – All rights reserved.
+            © 2026 <span className="font-semibold text-primary">InsurBe</span> GmbH
+            – All rights reserved.
           </p>
 
           {/* LINKS */}
-          <Link
-            href="/imprint"
-            className="text-sm text-gray-500 hover:text-primary transition"
-          >
-            Imprint
-          </Link>
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+            <Link
+              href="/imprint"
+              className="text-sm text-gray-500 hover:text-primary transition"
+            >
+              Imprint
+            </Link>
+            <Link
+              href="/privacy-policy"
+              className="text-sm text-gray-500 hover:text-primary transition"
+            >
+              Privacy Policy
+            </Link>
+            <Link
+              href="/cookie-policy"
+              className="text-sm text-gray-500 hover:text-primary transition"
+            >
+              Cookie Policy
+            </Link>
+            <a
+              href="/docs/terms-and-conditions.pdf"
+              download="Terms-and-Conditions.pdf"
+              className="text-sm text-gray-500 hover:text-primary transition"
+            >
+              Terms &amp; Conditions
+            </a>
+          </div>
         </div>
 
         {/* 🔥 DIVIDER */}
@@ -93,6 +114,15 @@ export default function Footer() {
           </div>
 
         </div>
+
+        {/* REGULATORY NOTICE */}
+        <p className="mt-8 max-w-4xl mx-auto text-center text-xs leading-relaxed text-gray-500">
+          InsurBe is registered (registration in progress) in the REGAFI by the
+          Autorité de Contrôle Prudentiel et de Résolution (&ldquo;ACPR&rdquo;) as a
+          Partner and Payment Agent of HiPay, a payment institution located at
+          Headquarters: 94 rue de Villiers |{" "}
+          <span className="whitespace-nowrap">92300 LEVALLOIS-PERRET</span> | FRANCE.
+        </p>
 
       </div>
     </footer>

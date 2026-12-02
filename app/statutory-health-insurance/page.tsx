@@ -194,7 +194,7 @@ export default function StatutoryHealthInsurancePage() {
           <aside className="xl:col-span-4 xl:sticky xl:top-24 self-start space-y-4">
             <div className="bg-white rounded-2xl border border-[#d9e8ff] shadow-[0_10px_28px_rgba(0,63,140,0.08)] p-6">
               <h3 className="text-2xl md:text-3xl leading-tight  text-[#0b2c6b]">
-                What makes Pluro stand out
+                What makes InsurBe stand out
               </h3>
               <ul className="mt-4 space-y-2">
                 {standOutPoints.map((point) => (
@@ -233,7 +233,7 @@ export default function StatutoryHealthInsurancePage() {
         <div className="max-w-7xl mx-auto px-5 md:px-6 py-14 md:py-16 grid gap-9 md:grid-cols-2 items-center">
           <div>
             <h2 className="text-3xl md:text-5xl font-bold text-[#05457f] leading-tight">
-              Contact Pluro and get everything you need for your move.
+              Contact InsurBe and get everything you need for your move.
             </h2>
             <p className="mt-5 text-[#05518f] text-lg md:text-2xl leading-relaxed">
               We provide clear guidance for each visa step, from health
@@ -249,11 +249,11 @@ export default function StatutoryHealthInsurancePage() {
           </div>
           <div className="relative min-h-[250px] rounded-3xl overflow-hidden shadow-[0_12px_30px_rgba(0,86,157,0.14)]">
             <Image
-              src="/images_assets/pluro.png"
-              alt="Pluro support"
+              src="/images_assets/hero2.jpg"
+              alt="Student contacting InsurBe support on her phone"
               fill
               sizes="(max-width: 768px) 100vw, 45vw"
-              className="object-cover"
+              className="object-cover object-[50%_20%]"
             />
           </div>
         </div>

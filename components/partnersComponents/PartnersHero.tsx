@@ -120,7 +120,7 @@ export default function PartnersHero() {
           >
             At{" "}
             <span className="font-bold bg-gradient-to-r from-primary to-primary bg-clip-text text-transparent">
-              Pluro
+              InsurBe
             </span>
             , our partners are an integral part of our ecosystem. Through these
             trusted collaborations, we provide seamless, fully digital, and

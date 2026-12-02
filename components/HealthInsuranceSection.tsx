@@ -66,7 +66,7 @@ export default function HealthInsuranceSection() {
             variants={fadeUp}
             className="mt-6 text-gray-600 text-lg max-w-xl"
           >
-            Pluro offers reliable health insurance solutions tailored for your
+            InsurBe offers reliable health insurance solutions tailored for your
             German visa requirements. Get the right coverage easily and stay
             protected throughout your journey.
           </motion.p>
@@ -113,14 +113,14 @@ export default function HealthInsuranceSection() {
               whileTap={{ scale: 0.96 }}
               className="bg-primary hover:hover:bg-primary-dark  text-white px-6 py-3 rounded-xl shadow-md transition"
             >
-              Get Pluro Plus Package
+              Get InsurBe Plus Package
             </motion.button>
 
             <motion.button
               whileHover={{ x: 4 }}
               className="text-primary font-medium flex items-center gap-1"
             >
-              Learn More About Pluro →
+              Learn More About InsurBe →
             </motion.button>
           </motion.div>
         </motion.div>

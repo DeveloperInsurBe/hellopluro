@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Pluro - Blocked Account & Visa Services",
+  title: "InsurBe - Blocked Account & Visa Services",
   description:
-    "Pluro simplifies the blocked account process for international students in Germany. We offer fast account setup, expert support, and a user-friendly dashboard to manage your visa needs with ease.",
+    "InsurBe simplifies the blocked account process for international students in Germany. We offer fast account setup, expert support, and a user-friendly dashboard to manage your visa needs with ease.",
 };
 
 export default function RootLayout({
