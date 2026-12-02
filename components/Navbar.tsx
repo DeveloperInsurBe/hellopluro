@@ -153,7 +153,7 @@ export default function Navbar() {
                     marginRight: "12px",
                     padding: "10px 20px",
                     borderRadius: "9999px",
-                    background: "#0000FF",
+                    background: "#820AD1",
                     color: "#fff",
                     fontWeight: 600,
                     fontSize: "14.5px",
@@ -162,7 +162,7 @@ export default function Navbar() {
                     display: "flex",
                     alignItems: "center",
                     gap: "6px",
-                    boxShadow: "0 6px 16px rgba(0,0,255,0.25)",
+                    boxShadow: "0 6px 16px rgba(130,10,209,0.25)",
                   }}
                 >
                   <Smartphone size={16} /> Get the app
@@ -206,9 +206,9 @@ export default function Navbar() {
                 }}
                 onMouseEnter={(e) => {
                   (e.currentTarget as HTMLButtonElement).style.background =
-                    "#e6e6ff";
+                    "#f3e8ff";
                   (e.currentTarget as HTMLButtonElement).style.color =
-                    "#0000FF";
+                    "#820AD1";
                 }}
                 onMouseLeave={(e) => {
                   (e.currentTarget as HTMLButtonElement).style.background =
@@ -256,9 +256,9 @@ export default function Navbar() {
                     }}
                     onMouseEnter={(e) => {
                       (e.currentTarget as HTMLAnchorElement).style.background =
-                        "#e6e6ff";
+                        "#f3e8ff";
                       (e.currentTarget as HTMLAnchorElement).style.color =
-                        "#0000FF";
+                        "#820AD1";
                     }}
                     onMouseLeave={(e) => {
                       (e.currentTarget as HTMLAnchorElement).style.background =
@@ -290,7 +290,7 @@ export default function Navbar() {
                 marginLeft: "8px",
                 padding: "10px 22px",
                 borderRadius: "9999px",
-                background: "linear-gradient(135deg, #0000FF, #0000cc)",
+                background: "linear-gradient(135deg, #820AD1, #6a08ab)",
                 color: "#fff",
                 fontWeight: 600,
                 fontSize: "14.5px",
@@ -347,9 +347,9 @@ export default function Navbar() {
             className="navbar-mobile-btn"
             onMouseEnter={(e) => {
               (e.currentTarget as HTMLButtonElement).style.background =
-                "#e6e6ff";
+                "#f3e8ff";
               (e.currentTarget as HTMLButtonElement).style.borderColor =
-                "#9999ff";
+                "#d799ff";
             }}
             onMouseLeave={(e) => {
               (e.currentTarget as HTMLButtonElement).style.background =
@@ -380,13 +380,13 @@ export default function Navbar() {
           <div
             style={{
               paddingBottom: "12px",
-              borderTop: "1px solid #e6e6ff",
+              borderTop: "1px solid #f3e8ff",
             }}
           >
             <div
               style={{
-                background: "#f0f4ff",
-                border: "1px solid #d6dcff",
+                background: "#f9f0ff",
+                border: "1px solid #efd6ff",
                 borderRadius: "14px",
                 padding: "10px",
                 marginTop: "8px",
@@ -417,9 +417,9 @@ export default function Navbar() {
                   }}
                   onMouseEnter={(e) => {
                     (e.currentTarget as HTMLAnchorElement).style.background =
-                      "#e6e6ff";
+                      "#f3e8ff";
                     (e.currentTarget as HTMLAnchorElement).style.color =
-                      "#0000FF";
+                      "#820AD1";
                   }}
                   onMouseLeave={(e) => {
                     (e.currentTarget as HTMLAnchorElement).style.background =
@@ -445,7 +445,7 @@ export default function Navbar() {
                   fontSize: "15px",
                   color: "#fff",
                   textDecoration: "none",
-                  background: "linear-gradient(135deg, #0000FF, #0000cc)",
+                  background: "linear-gradient(135deg, #820AD1, #6a08ab)",
                   marginTop: "4px",
                 }}
               >
@@ -505,8 +505,8 @@ function NavLink({
         transition: "background 0.15s, color 0.15s",
       }}
       onMouseEnter={(e) => {
-        (e.currentTarget as HTMLAnchorElement).style.background = "#e6e6ff";
-        (e.currentTarget as HTMLAnchorElement).style.color = "#0000FF";
+        (e.currentTarget as HTMLAnchorElement).style.background = "#f3e8ff";
+        (e.currentTarget as HTMLAnchorElement).style.color = "#820AD1";
       }}
       onMouseLeave={(e) => {
         (e.currentTarget as HTMLAnchorElement).style.background = "transparent";

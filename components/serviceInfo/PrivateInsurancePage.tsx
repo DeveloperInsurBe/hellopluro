@@ -25,7 +25,7 @@ export default function PrivateInsurancePage() {
   const [openModal, setOpenModal] = useState(false);
 
   return (
-    <div className="bg-[#f7f8fc]">
+    <div className="bg-[#faf7fc]">
       {/* SPLIT HERO */}
       <section className="max-w-7xl mx-auto px-5 md:px-6 py-12 md:py-20 grid gap-10 lg:grid-cols-2 items-center">
         <motion.div initial={{ opacity: 0, x: -30 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6 }}>
@@ -99,7 +99,7 @@ export default function PrivateInsurancePage() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.45, delay: i * 0.08 }}
-                  className="flex gap-4 rounded-2xl bg-[#f7f8fc] p-5"
+                  className="flex gap-4 rounded-2xl bg-[#faf7fc] p-5"
                 >
                   <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-primary shadow-sm">
                     <Icon size={20} />

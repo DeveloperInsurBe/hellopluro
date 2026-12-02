@@ -39,7 +39,7 @@ export default function StudentBlockedInfo() {
           {/* TITLE */}
           <motion.h2
             variants={fadeUp}
-            className="text-3xl md:text-5xl font-bold text-[#0b2c6b] leading-tight"
+            className="text-3xl md:text-5xl font-bold text-[#450b6b] leading-tight"
           >
             Are you an international student who needs a{" "}
             <span className="text-primary">blocked account</span> before
@@ -59,7 +59,7 @@ export default function StudentBlockedInfo() {
           {/* SUBTITLE */}
           <motion.h3
             variants={fadeUp}
-            className="mt-8 text-lg md:text-xl font-semibold text-[#0b2c6b]"
+            className="mt-8 text-lg md:text-xl font-semibold text-[#450b6b]"
           >
             Estimated cost for a 12-month blocked account
           </motion.h3>

@@ -87,7 +87,7 @@ const dialCodeToFlagEmoji = (dialCode: string) => {
 };
 
 const cardBaseClass =
-  "bg-white/92 backdrop-blur-sm border border-[#d6e5ff] rounded-2xl shadow-[0_20px_45px_rgba(18,63,130,0.08)]";
+  "bg-white/92 backdrop-blur-sm border border-[#efd6ff] rounded-2xl shadow-[0_20px_45px_rgba(86,18,130,0.08)]";
 
 const fadeInUp = {
   initial: { opacity: 0, y: 16 },
@@ -267,34 +267,34 @@ export default function PreCheckClient({
         <AnimatePresence mode="wait">
         {phase === "precheck" && (
           <motion.section key="phase-precheck" {...fadeInUp} className={`${cardBaseClass} p-5 md:p-7`}>
-            <h1 className="text-2xl md:text-3xl font-semibold text-[#0b2c6b]">Pre-check</h1>
-            <p className="mt-4 rounded-xl bg-[#dcf7ff] text-[#0673a8] p-3.5 text-sm md:text-base">
+            <h1 className="text-2xl md:text-3xl font-semibold text-[#450b6b]">Pre-check</h1>
+            <p className="mt-4 rounded-xl bg-[#f1dcff] text-[#6806a8] p-3.5 text-sm md:text-base">
               Please note that you will need the following documents to book your insurance.
             </p>
 
-            <h2 className="mt-6 text-xl md:text-2xl font-semibold text-[#0b2c6b]">
+            <h2 className="mt-6 text-xl md:text-2xl font-semibold text-[#450b6b]">
               Your documents (required)
             </h2>
-            <p className="mt-2 text-[#2d4d7f] text-sm md:text-base">
+            <p className="mt-2 text-[#5e2d7f] text-sm md:text-base">
               Please confirm each required document is ready before you continue.
             </p>
 
             <div className="mt-5 space-y-3">
-              <label className="flex items-center gap-3 text-base text-[#0e3570] font-medium">
+              <label className="flex items-center gap-3 text-base text-[#490e70] font-medium">
                 <input
                   type="checkbox"
                   checked={passportReady}
                   onChange={(e) => setPassportReady(e.target.checked)}
-                  className="h-5 w-5 rounded border-[#9ab8e8]"
+                  className="h-5 w-5 rounded border-[#c99ae8]"
                 />
                 Passport <span className="text-red-500">*</span>
               </label>
-              <label className="flex items-center gap-3 text-base text-[#0e3570] font-medium">
+              <label className="flex items-center gap-3 text-base text-[#490e70] font-medium">
                 <input
                   type="checkbox"
                   checked={admissionReady}
                   onChange={(e) => setAdmissionReady(e.target.checked)}
-                  className="h-5 w-5 rounded border-[#9ab8e8]"
+                  className="h-5 w-5 rounded border-[#c99ae8]"
                 />
                 Work contract / Admission letter <span className="text-red-500">*</span>
               </label>
@@ -304,14 +304,14 @@ export default function PreCheckClient({
 
         {phase === "customerType" && (
           <motion.section key="phase-customerType" {...fadeInUp} className={`${cardBaseClass} p-5 md:p-7`}>
-            <h1 className="text-2xl md:text-3xl font-semibold text-[#0b2c6b]">
+            <h1 className="text-2xl md:text-3xl font-semibold text-[#450b6b]">
               Get Started with your Statutory Health Insurance application
             </h1>
-            <p className="mt-3 text-[#2d4d7f] text-sm md:text-base">
+            <p className="mt-3 text-[#5e2d7f] text-sm md:text-base">
               Fill in the form below to obtain your Statutory health insurance policy for German visa application.
             </p>
 
-            <h2 className="mt-6 text-xl md:text-2xl font-semibold text-[#0b2c6b]">
+            <h2 className="mt-6 text-xl md:text-2xl font-semibold text-[#450b6b]">
               Are you a new or existing customer?
             </h2>
             <div className="mt-5 space-y-4">
@@ -439,7 +439,7 @@ export default function PreCheckClient({
                     onNumberChange={(value) => setField("phoneNumber", value)}
                   />
                 </div>
-                <label className="mt-6 flex items-start gap-3 text-[#244a7d]">
+                <label className="mt-6 flex items-start gap-3 text-[#5a247d]">
                   <input
                     type="checkbox"
                     checked={data.acceptedStep2Terms}
@@ -523,7 +523,7 @@ export default function PreCheckClient({
                   <InputField label="Country *" value={data.country} onChange={(value) => setField("country", value)} placeholder="e.g., Germany" />
                   <InputField label="Postal Code *" value={data.postalCode} onChange={(value) => setField("postalCode", value)} placeholder="e.g., 10115" />
                 </div>
-                <label className="mt-4 flex items-center gap-3 text-[#244a7d]">
+                <label className="mt-4 flex items-center gap-3 text-[#5a247d]">
                   <input
                     type="checkbox"
                     checked={data.alreadyInGermany}
@@ -542,7 +542,7 @@ export default function PreCheckClient({
                     placeholder="Please select your marital status"
                   />
                   <div>
-                    <p className="mb-2 text-[#0e3570] font-semibold">
+                    <p className="mb-2 text-[#490e70] font-semibold">
                       Do you want to co-insure your dependents living in Germany free of charge? *
                     </p>
                     <div className="grid gap-3 md:grid-cols-2">
@@ -596,7 +596,7 @@ export default function PreCheckClient({
               <StepCard title="Review and Declaration" subtitle="Please review your statutory health insurance details carefully before submitting.">
                 <ReviewGrid data={data} />
                 <div className="mt-8 space-y-3">
-                  <label className="flex items-start gap-3 text-[#244a7d]">
+                  <label className="flex items-start gap-3 text-[#5a247d]">
                     <input
                       type="checkbox"
                       checked={data.acceptedFinalTerms}
@@ -605,7 +605,7 @@ export default function PreCheckClient({
                     />
                     I confirm and read the <span className="text-primary underline">Terms & Conditions</span>.
                   </label>
-                  <label className="flex items-start gap-3 text-[#244a7d]">
+                  <label className="flex items-start gap-3 text-[#5a247d]">
                     <input
                       type="checkbox"
                       checked={data.acceptedFinalPrivacy}
@@ -626,7 +626,7 @@ export default function PreCheckClient({
             type="button"
             onClick={goBack}
             disabled={phase === "precheck"}
-            className="px-6 py-2.5 rounded-xl border border-[#c8dbff] bg-white text-[#0b2c6b] font-semibold cursor-pointer transition hover:shadow-[0_6px_16px_rgba(11,44,107,0.12)] hover:-translate-y-0.5 disabled:opacity-45 disabled:cursor-not-allowed"
+            className="px-6 py-2.5 rounded-xl border border-[#e9c8ff] bg-white text-[#450b6b] font-semibold cursor-pointer transition hover:shadow-[0_6px_16px_rgba(69,11,107,0.12)] hover:-translate-y-0.5 disabled:opacity-45 disabled:cursor-not-allowed"
           >
             Back
           </button>
@@ -636,7 +636,7 @@ export default function PreCheckClient({
               type="button"
               onClick={submitLaterMessage}
               disabled={!canContinueStep}
-              className="min-w-[220px] px-6 py-2.5 rounded-xl bg-[linear-gradient(135deg,#0000FF,#0036d1)] text-white font-semibold cursor-pointer transition hover:shadow-[0_10px_20px_rgba(0,0,255,0.28)] hover:-translate-y-0.5 disabled:bg-[#cfd8e6] disabled:shadow-none disabled:translate-y-0 disabled:cursor-not-allowed"
+              className="min-w-[220px] px-6 py-2.5 rounded-xl bg-[linear-gradient(135deg,#820AD1,#7e00d1)] text-white font-semibold cursor-pointer transition hover:shadow-[0_10px_20px_rgba(130,10,209,0.28)] hover:-translate-y-0.5 disabled:bg-[#cfd8e6] disabled:shadow-none disabled:translate-y-0 disabled:cursor-not-allowed"
             >
               Book now
             </button>
@@ -649,7 +649,7 @@ export default function PreCheckClient({
                 (phase === "customerType" && !canContinueCustomerType) ||
                 (phase === "wizard" && !canContinueStep)
               }
-              className="min-w-[220px] px-6 py-2.5 rounded-xl bg-[linear-gradient(135deg,#0000FF,#0036d1)] text-white font-semibold cursor-pointer transition hover:shadow-[0_10px_20px_rgba(0,0,255,0.28)] hover:-translate-y-0.5 disabled:bg-[#cfd8e6] disabled:shadow-none disabled:translate-y-0 disabled:cursor-not-allowed"
+              className="min-w-[220px] px-6 py-2.5 rounded-xl bg-[linear-gradient(135deg,#820AD1,#7e00d1)] text-white font-semibold cursor-pointer transition hover:shadow-[0_10px_20px_rgba(130,10,209,0.28)] hover:-translate-y-0.5 disabled:bg-[#cfd8e6] disabled:shadow-none disabled:translate-y-0 disabled:cursor-not-allowed"
             >
               Further
             </button>
@@ -674,18 +674,18 @@ function Stepper({ activeStep }: { activeStep: number }) {
                 <div
                   className={`h-7 w-7 rounded-full flex items-center justify-center text-xs font-semibold ${
                     isActive
-                      ? "bg-[#08b1dc] text-white"
+                      ? "bg-[#8808dc] text-white"
                       : isDone
-                      ? "bg-[#0b2c6b] text-white"
-                      : "bg-white border border-[#9ab8e8] text-[#0b2c6b]"
+                      ? "bg-[#450b6b] text-white"
+                      : "bg-white border border-[#c99ae8] text-[#450b6b]"
                   }`}
                 >
                   {stepNumber}
                 </div>
-                <span className="text-[#1f3f74] whitespace-nowrap text-sm">{label}</span>
+                <span className="text-[#521f74] whitespace-nowrap text-sm">{label}</span>
               </div>
               {stepNumber < stepItems.length && (
-                <div className="mx-2 h-px flex-1 bg-[#c9ddff]" />
+                <div className="mx-2 h-px flex-1 bg-[#eac9ff]" />
               )}
             </div>
           );
@@ -710,9 +710,9 @@ function StepCard({
       initial={{ opacity: 0, y: 14 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.22, ease: "easeOut" }}
-      className="rounded-2xl border border-[#dbe9ff] bg-gradient-to-b from-white to-[#fbfdff] p-4 md:p-6 shadow-[0_10px_26px_rgba(15,76,145,0.08)]"
+      className="rounded-2xl border border-[#f1dbff] bg-gradient-to-b from-white to-[#fdfbff] p-4 md:p-6 shadow-[0_10px_26px_rgba(93,15,145,0.08)]"
     >
-      <h2 className="text-xl md:text-2xl font-semibold text-[#0b2c6b]">{title}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold text-[#450b6b]">{title}</h2>
       <p className="mt-1.5 text-[#456290] text-sm md:text-base">{subtitle}</p>
       <div className="mt-5">{children}</div>
     </motion.div>
@@ -726,7 +726,7 @@ function SectionTitle({
   children: React.ReactNode;
   className?: string;
 }) {
-  return <h3 className={`text-lg md:text-xl font-semibold text-[#0b2c6b] ${className}`}>{children}</h3>;
+  return <h3 className={`text-lg md:text-xl font-semibold text-[#450b6b] ${className}`}>{children}</h3>;
 }
 
 function OptionCard({
@@ -746,11 +746,11 @@ function OptionCard({
       onClick={onClick}
       className={`w-full text-left rounded-2xl border p-4 transition-all duration-200 cursor-pointer ${
         selected
-          ? "border-primary bg-[#eef4ff] shadow-[0_8px_18px_rgba(0,0,255,0.14)]"
-          : "border-[#d9e8ff] bg-white hover:border-[#9ec4ff] hover:-translate-y-0.5 hover:shadow-[0_10px_18px_rgba(18,63,130,0.12)]"
+          ? "border-primary bg-[#f8eeff] shadow-[0_8px_18px_rgba(130,10,209,0.14)]"
+          : "border-[#f0d9ff] bg-white hover:border-[#d89eff] hover:-translate-y-0.5 hover:shadow-[0_10px_18px_rgba(86,18,130,0.12)]"
       }`}
     >
-      <p className="text-lg md:text-xl font-semibold text-[#0b2c6b]">{title}</p>
+      <p className="text-lg md:text-xl font-semibold text-[#450b6b]">{title}</p>
       <p className="text-[#355687] mt-1 text-sm md:text-base">{description}</p>
     </button>
   );
@@ -775,22 +775,22 @@ function PlanCard({
       onClick={onClick}
       className={`text-left rounded-2xl border p-4 transition-all duration-200 cursor-pointer ${
         selected
-          ? "border-[#31bfe5] bg-[#e7faff] shadow-[0_10px_22px_rgba(13,149,215,0.18)]"
-          : "border-[#d9e8ff] bg-white hover:border-[#9ec4ff] hover:-translate-y-0.5 hover:shadow-[0_10px_20px_rgba(18,63,130,0.10)]"
+          ? "border-[#9e31e5] bg-[#f5e7ff] shadow-[0_10px_22px_rgba(135,13,215,0.18)]"
+          : "border-[#f0d9ff] bg-white hover:border-[#d89eff] hover:-translate-y-0.5 hover:shadow-[0_10px_20px_rgba(86,18,130,0.10)]"
       }`}
     >
       <div className="flex items-center justify-between gap-3">
-        <p className="text-2xl font-semibold text-[#0b2c6b]">{name}</p>
+        <p className="text-2xl font-semibold text-[#450b6b]">{name}</p>
         {recommended && (
-          <span className="rounded-full bg-[#20d4a7] px-3 py-1 text-sm text-[#07445a] font-semibold">
+          <span className="rounded-full bg-[#20d4a7] px-3 py-1 text-sm text-[#39075a] font-semibold">
             Recommended
           </span>
         )}
       </div>
       <ul className="mt-3 space-y-1 text-sm">
         {points.map((point) => (
-          <li key={point} className="flex items-center gap-2 text-[#2b5688]">
-            <Check className="w-4 h-4 text-[#00a7d1]" />
+          <li key={point} className="flex items-center gap-2 text-[#632b88]">
+            <Check className="w-4 h-4 text-[#7e00d1]" />
             <span>{point}</span>
           </li>
         ))}
@@ -814,13 +814,13 @@ function InputField({
 }) {
   return (
     <label className="block">
-      <span className="block mb-1 text-[#0e3570] text-sm font-semibold">{label}</span>
+      <span className="block mb-1 text-[#490e70] text-sm font-semibold">{label}</span>
       <input
         type={type}
         value={value}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
-        className="w-full h-11 rounded-xl border border-[#c8dbff] bg-[#f8fbff] px-3.5 text-sm text-[#143a73] outline-none transition focus:ring-2 focus:ring-[#a6c6ff]"
+        className="w-full h-11 rounded-xl border border-[#e9c8ff] bg-[#fcf8ff] px-3.5 text-sm text-[#4d1473] outline-none transition focus:ring-2 focus:ring-[#dca6ff]"
       />
     </label>
   );
@@ -841,11 +841,11 @@ function SelectField({
 }) {
   return (
     <label className="block">
-      <span className="block mb-1 text-[#0e3570] text-sm font-semibold">{label}</span>
+      <span className="block mb-1 text-[#490e70] text-sm font-semibold">{label}</span>
       <select
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="w-full h-11 rounded-xl border border-[#c8dbff] bg-[#f8fbff] px-3.5 text-sm text-[#143a73] outline-none transition focus:ring-2 focus:ring-[#a6c6ff]"
+        className="w-full h-11 rounded-xl border border-[#e9c8ff] bg-[#fcf8ff] px-3.5 text-sm text-[#4d1473] outline-none transition focus:ring-2 focus:ring-[#dca6ff]"
       >
         <option value="">{placeholder ?? "Please select"}</option>
         {options.map((opt) => (
@@ -872,15 +872,15 @@ function PhoneField({
   const flag = dialCodeToFlagEmoji(dialCode);
   return (
     <div>
-      <p className="mb-1 text-[#0e3570] text-sm font-semibold">Phone Number *</p>
+      <p className="mb-1 text-[#490e70] text-sm font-semibold">Phone Number *</p>
       <div className="flex gap-2">
-        <div className="w-[130px] h-11 rounded-xl border border-[#c8dbff] bg-[#f8fbff] px-3 flex items-center gap-2">
+        <div className="w-[130px] h-11 rounded-xl border border-[#e9c8ff] bg-[#fcf8ff] px-3 flex items-center gap-2">
           <span className="text-lg">{flag}</span>
           <input
             type="text"
             value={dialCode}
             onChange={(e) => onDialCodeChange(normalizeDialCode(e.target.value))}
-            className="w-full bg-transparent text-sm text-[#143a73] outline-none"
+            className="w-full bg-transparent text-sm text-[#4d1473] outline-none"
             placeholder="+1"
           />
         </div>
@@ -888,7 +888,7 @@ function PhoneField({
           type="tel"
           value={number}
           onChange={(e) => onNumberChange(e.target.value.replace(/[^\d\s-]/g, ""))}
-          className="flex-1 h-11 rounded-xl border border-[#c8dbff] bg-[#f8fbff] px-3.5 text-sm text-[#143a73] outline-none focus:ring-2 focus:ring-[#a6c6ff]"
+          className="flex-1 h-11 rounded-xl border border-[#e9c8ff] bg-[#fcf8ff] px-3.5 text-sm text-[#4d1473] outline-none focus:ring-2 focus:ring-[#dca6ff]"
           placeholder="Enter phone number"
         />
       </div>
@@ -907,10 +907,10 @@ function FileField({
 }) {
   return (
     <div>
-      <p className="mb-2 text-[#0e3570] text-sm font-semibold">{label}</p>
-      <label className="h-36 rounded-2xl border-2 border-dashed border-[#78b9ff] bg-[#f6fbff] flex flex-col items-center justify-center gap-2 cursor-pointer transition hover:bg-[#eef7ff]">
+      <p className="mb-2 text-[#490e70] text-sm font-semibold">{label}</p>
+      <label className="h-36 rounded-2xl border-2 border-dashed border-[#c978ff] bg-[#fbf6ff] flex flex-col items-center justify-center gap-2 cursor-pointer transition hover:bg-[#f8eeff]">
         <Upload className="w-6 h-6 text-primary" />
-        <span className="text-[#0b2c6b] text-sm font-semibold">
+        <span className="text-[#450b6b] text-sm font-semibold">
           {file ? "Click to replace file" : "Click to upload"}
         </span>
         <span className="text-[#5a76a8] text-sm">PNG, PDF, JPG (max 5MB)</span>
@@ -941,8 +941,8 @@ function ToggleCard({
       onClick={onClick}
       className={`h-11 rounded-xl border text-left px-4 text-sm font-semibold cursor-pointer transition-all duration-200 ${
         selected
-          ? "border-primary bg-[#eef4ff] text-[#0b2c6b]"
-          : "border-[#c8dbff] bg-white text-[#335888] hover:border-[#9ec4ff]"
+          ? "border-primary bg-[#f8eeff] text-[#450b6b]"
+          : "border-[#e9c8ff] bg-white text-[#663388] hover:border-[#d89eff]"
       }`}
     >
       {label}
@@ -952,8 +952,8 @@ function ToggleCard({
 
 function ReviewGrid({ data }: { data: ApplicationData }) {
   return (
-    <div className="rounded-xl border border-[#d6e5ff] bg-[#fbfdff] p-4 md:p-6">
-      <div className="grid gap-3 md:grid-cols-2 text-[#1f3f74] text-sm">
+    <div className="rounded-xl border border-[#efd6ff] bg-[#fdfbff] p-4 md:p-6">
+      <div className="grid gap-3 md:grid-cols-2 text-[#521f74] text-sm">
         <ReviewItem label="Provider" value={data.selectedPlan} />
         <ReviewItem label="Previously insured" value={data.previousInsuredWhere} />
         <ReviewItem label="Insurance type" value={data.insuranceType} />

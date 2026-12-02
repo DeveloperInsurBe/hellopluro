@@ -139,7 +139,7 @@ export default function AppDownloadSection() {
             <div className="absolute -top-6 right-10 w-64 h-64 bg-primary/15 rounded-full blur-3xl" />
             <div className="absolute bottom-0 left-10 w-56 h-56 bg-primary-light rounded-full blur-3xl" />
 
-            <div className="relative w-full max-w-[440px] h-[540px] rounded-[28px] overflow-hidden bg-primary shadow-[0_20px_60px_rgba(0,0,255,0.18)] border border-primary/20">
+            <div className="relative w-full max-w-[440px] h-[540px] rounded-[28px] overflow-hidden bg-primary shadow-[0_20px_60px_rgba(130,10,209,0.18)] border border-primary/20">
               <Image
                 src="/images_assets/studenttab.jpg"
                 alt="Student managing her German visa steps in the InsurBe app"
@@ -153,7 +153,7 @@ export default function AppDownloadSection() {
             <motion.div
               animate={{ y: [0, -6, 0] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute bottom-10 left-6 bg-white/95 backdrop-blur px-4 py-3 rounded-2xl border border-primary/20 shadow-[0_12px_28px_rgba(0,0,255,0.14)]"
+              className="absolute bottom-10 left-6 bg-white/95 backdrop-blur px-4 py-3 rounded-2xl border border-primary/20 shadow-[0_12px_28px_rgba(130,10,209,0.14)]"
             >
               <p className="text-xs text-gray-500">Now available</p>
               <p className="text-sm font-semibold text-gray-800">InsurBe for Android</p>

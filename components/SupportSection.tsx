@@ -93,7 +93,7 @@ export default function SupportSection() {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.96 }}
                 onClick={() => setOpenModal(true)}
-                className="bg-white text-[#385ae4] px-6 py-3 rounded-lg font-medium shadow-md hover:shadow-lg transition"
+                className="bg-white text-[#a038e4] px-6 py-3 rounded-lg font-medium shadow-md hover:shadow-lg transition"
               >
                 Contact Us
               </motion.button>

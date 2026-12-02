@@ -74,7 +74,7 @@ export default function HeroSectionHome() {
               ease: [0.22, 1, 0.36, 1],
             }}
             whileHover={{ y: -6, rotate: -1, scale: 1.01 }}
-            className="relative w-[82%] max-w-[420px] h-[360px] md:h-[440px] rounded-[28px] overflow-hidden shadow-[0_20px_60px_rgba(0,0,255,0.18)] border border-primary/20 bg-white"
+            className="relative w-[82%] max-w-[420px] h-[360px] md:h-[440px] rounded-[28px] overflow-hidden shadow-[0_20px_60px_rgba(130,10,209,0.18)] border border-primary/20 bg-white"
           >
             <motion.div
               className="absolute inset-0"
@@ -107,7 +107,7 @@ export default function HeroSectionHome() {
             <motion.div
               animate={{ y: [0, -6, 0] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-              className="bg-white/95 backdrop-blur px-4 py-3 rounded-2xl border border-primary/20 shadow-[0_12px_28px_rgba(0,0,255,0.14)]"
+              className="bg-white/95 backdrop-blur px-4 py-3 rounded-2xl border border-primary/20 shadow-[0_12px_28px_rgba(130,10,209,0.14)]"
             >
               <div className="flex items-center gap-2">
                 <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary text-white">
@@ -147,7 +147,7 @@ export default function HeroSectionHome() {
                 ease: "easeInOut",
                 delay: 0.2,
               }}
-              className="bg-primary text-white px-4 py-3 rounded-2xl shadow-[0_12px_28px_rgba(0,0,204,0.28)]"
+              className="bg-primary text-white px-4 py-3 rounded-2xl shadow-[0_12px_28px_rgba(106,8,171,0.28)]"
             >
               <p className="text-[11px] md:text-xs uppercase tracking-wider text-white/80">
                 Visa Fund Status

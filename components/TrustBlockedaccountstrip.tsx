@@ -60,11 +60,11 @@ export default function TrustFeaturesStrip() {
         ${FONT_IMPORTS}
 
         .tfs-root {
-          --bg: #EEF2FB;
+          --bg: #F6EEFB;
           --ink: #0B1B33;
           --ink-soft: #4C5C7A;
-          --accent: #2F5AF5;
-          --accent-light: #6EA8FE;
+          --accent: #A62FF5;
+          --accent-light: #C56EFE;
           --glass-fill: rgba(255,255,255,0.55);
           --glass-border: rgba(255,255,255,0.75);
 
@@ -88,17 +88,17 @@ export default function TrustFeaturesStrip() {
         .tfs-blob-1 {
           width: 340px; height: 340px;
           top: -140px; left: -80px;
-          background: radial-gradient(circle, #A9C2FF, transparent 70%);
+          background: radial-gradient(circle, #DDA9FF, transparent 70%);
         }
         .tfs-blob-2 {
           width: 380px; height: 380px;
           bottom: -180px; left: 38%;
-          background: radial-gradient(circle, #BFE0FF, transparent 70%);
+          background: radial-gradient(circle, #E6BFFF, transparent 70%);
         }
         .tfs-blob-3 {
           width: 300px; height: 300px;
           top: -120px; right: -60px;
-          background: radial-gradient(circle, #C9D4FF, transparent 70%);
+          background: radial-gradient(circle, #EAC9FF, transparent 70%);
         }
 
         .tfs-inner {
@@ -123,7 +123,7 @@ export default function TrustFeaturesStrip() {
           border: 1px solid var(--glass-border);
           backdrop-filter: blur(18px) saturate(160%);
           -webkit-backdrop-filter: blur(18px) saturate(160%);
-          box-shadow: 0 8px 30px rgba(47,90,245,0.1), inset 0 1px 0 rgba(255,255,255,0.6);
+          box-shadow: 0 8px 30px rgba(166,47,245,0.1), inset 0 1px 0 rgba(255,255,255,0.6);
           opacity: 0;
           transform: translateY(18px);
           transition: opacity 0.6s ease, transform 0.6s ease, box-shadow 0.3s ease, background 0.3s ease;
@@ -132,7 +132,7 @@ export default function TrustFeaturesStrip() {
         .tfs-item:hover {
           transform: translateY(-5px);
           background: rgba(255,255,255,0.72);
-          box-shadow: 0 18px 40px rgba(47,90,245,0.16), inset 0 1px 0 rgba(255,255,255,0.7);
+          box-shadow: 0 18px 40px rgba(166,47,245,0.16), inset 0 1px 0 rgba(255,255,255,0.7);
         }
 
         .tfs-badge {
@@ -147,13 +147,13 @@ export default function TrustFeaturesStrip() {
         .tfs-badge-ring {
           position: absolute;
           inset: 0;
-          border: 1.5px dashed rgba(47,90,245,0.35);
+          border: 1.5px dashed rgba(166,47,245,0.35);
           border-radius: 50%;
           transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s ease;
         }
         .tfs-item:hover .tfs-badge-ring {
           transform: rotate(110deg);
-          border-color: rgba(47,90,245,0.6);
+          border-color: rgba(166,47,245,0.6);
         }
         .tfs-badge-core {
           width: 38px;
@@ -164,7 +164,7 @@ export default function TrustFeaturesStrip() {
           align-items: center;
           justify-content: center;
           color: #fff;
-          box-shadow: 0 6px 14px rgba(47,90,245,0.35);
+          box-shadow: 0 6px 14px rgba(166,47,245,0.35);
           transition: transform 0.3s ease;
         }
         .tfs-item:hover .tfs-badge-core { transform: scale(1.06); }

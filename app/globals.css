@@ -5,9 +5,9 @@
   --foreground: #171717;
 
   /* 🔵 THEME */
-  --primary: #0000FF;
-  --primary-dark: #0000cc;
-  --primary-light: #e6e6ff;
+  --primary: #820AD1;
+  --primary-dark: #6a08ab;
+  --primary-light: #f3e8ff;
 }
 
 @theme inline {

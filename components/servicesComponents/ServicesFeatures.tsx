@@ -58,7 +58,7 @@ export default function ServicesFeatures() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-100px" }}
-          className="text-center text-3xl md:text-5xl font-bold text-[#0b2c6b] leading-tight"
+          className="text-center text-3xl md:text-5xl font-bold text-[#450b6b] leading-tight"
         >
           Open your <span className="text-primary">German Blocked</span>{" "}
           Account online
@@ -91,7 +91,7 @@ export default function ServicesFeatures() {
 
               {/* TEXT */}
               <div>
-                <h3 className="text-lg md:text-xl font-semibold text-[#0b2c6b]">
+                <h3 className="text-lg md:text-xl font-semibold text-[#450b6b]">
                   {item.title}
                 </h3>
                 <p className="text-gray-600 mt-2 text-sm md:text-base leading-relaxed">
@@ -113,7 +113,7 @@ export default function ServicesFeatures() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.96 }}
-            className="bg-[#0b2c6b] hover:bg-[#082155] text-white px-8 py-4 rounded-2xl font-semibold shadow-md transition"
+            className="bg-[#450b6b] hover:bg-[#360855] text-white px-8 py-4 rounded-2xl font-semibold shadow-md transition"
           >
             Create Blocked Account Now
           </motion.button>

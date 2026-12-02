@@ -59,7 +59,7 @@ export default function GetAppDrawer({ isOpen, onClose }: Props) {
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ type: "tween", duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed right-0 top-0 z-[80] flex h-full w-full sm:w-[440px] flex-col overflow-y-auto bg-gradient-to-b from-primary via-[#0a2a8f] to-[#061a5c] text-white shadow-[-20px_0_60px_rgba(0,0,0,0.25)]"
+            className="fixed right-0 top-0 z-[80] flex h-full w-full sm:w-[440px] flex-col overflow-y-auto bg-gradient-to-b from-primary via-[#5a0a8f] to-[#3a065c] text-white shadow-[-20px_0_60px_rgba(0,0,0,0.25)]"
           >
             <div className="flex justify-end p-5">
               <button

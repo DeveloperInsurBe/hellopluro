@@ -74,7 +74,7 @@ export default function LearnMore() {
 
             <motion.h1
               variants={fadeUp}
-              className="mt-6 text-4xl md:text-6xl font-bold leading-tight text-[#0b2c6b]"
+              className="mt-6 text-4xl md:text-6xl font-bold leading-tight text-[#450b6b]"
             >
               Learn More About <span className="text-primary">InsurBe</span>
             </motion.h1>
@@ -96,13 +96,13 @@ export default function LearnMore() {
             <motion.div variants={fadeUp} className="mt-8 flex flex-col sm:flex-row gap-3">
               <Link
                 href="/blocked-account/application"
-                className="inline-flex items-center justify-center gap-2 rounded-2xl bg-primary px-7 py-4 font-semibold text-white shadow-[0_12px_28px_rgba(0,0,255,0.3)] transition hover:-translate-y-0.5 hover:bg-primary-dark"
+                className="inline-flex items-center justify-center gap-2 rounded-2xl bg-primary px-7 py-4 font-semibold text-white shadow-[0_12px_28px_rgba(130,10,209,0.3)] transition hover:-translate-y-0.5 hover:bg-primary-dark"
               >
                 Open blocked account <ArrowRight size={18} />
               </Link>
               <Link
                 href="/our-packages"
-                className="inline-flex items-center justify-center rounded-2xl border border-[#0b2c6b]/15 bg-white px-7 py-4 font-semibold text-[#0b2c6b] transition hover:border-primary hover:text-primary"
+                className="inline-flex items-center justify-center rounded-2xl border border-[#450b6b]/15 bg-white px-7 py-4 font-semibold text-[#450b6b] transition hover:border-primary hover:text-primary"
               >
                 Explore our services
               </Link>
@@ -117,7 +117,7 @@ export default function LearnMore() {
             className="relative"
           >
             <div className="absolute -top-8 -right-8 w-64 h-64 bg-primary/15 rounded-full blur-3xl" />
-            <div className="relative h-[320px] md:h-[440px] rounded-[32px] overflow-hidden border-4 border-white shadow-[0_30px_60px_-20px_rgba(11,44,107,0.35)]">
+            <div className="relative h-[320px] md:h-[440px] rounded-[32px] overflow-hidden border-4 border-white shadow-[0_30px_60px_-20px_rgba(69,11,107,0.35)]">
               <Image
                 src="/images_assets/student4.jpg"
                 alt="International students in Germany"
@@ -171,7 +171,7 @@ export default function LearnMore() {
         >
           <motion.h2
             variants={fadeUp}
-            className="text-3xl md:text-4xl font-bold text-[#0b2c6b]"
+            className="text-3xl md:text-4xl font-bold text-[#450b6b]"
           >
             What is a Blocked Account?
           </motion.h2>
@@ -198,14 +198,14 @@ export default function LearnMore() {
       </section>
 
       {/* WHY CHOOSE INSURBE */}
-      <section className="bg-[#f5f7ff] py-16 md:py-24">
+      <section className="bg-[#fbf5ff] py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-5 md:px-6">
           <motion.h2
             variants={fadeUp}
             initial="hidden"
             whileInView="show"
             viewport={{ once: true }}
-            className="text-3xl md:text-4xl font-bold text-center text-[#0b2c6b]"
+            className="text-3xl md:text-4xl font-bold text-center text-[#450b6b]"
           >
             Why Choose InsurBe?
           </motion.h2>
@@ -222,12 +222,12 @@ export default function LearnMore() {
                 key={title}
                 variants={fadeUp}
                 whileHover={{ y: -6 }}
-                className="group bg-white p-7 rounded-2xl border border-transparent shadow-sm transition hover:border-primary/30 hover:shadow-[0_16px_36px_rgba(0,0,255,0.12)]"
+                className="group bg-white p-7 rounded-2xl border border-transparent shadow-sm transition hover:border-primary/30 hover:shadow-[0_16px_36px_rgba(130,10,209,0.12)]"
               >
                 <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary-light text-primary transition group-hover:bg-primary group-hover:text-white">
                   <Icon size={22} />
                 </span>
-                <h3 className="mt-5 text-lg font-semibold text-[#0b2c6b]">{title}</h3>
+                <h3 className="mt-5 text-lg font-semibold text-[#450b6b]">{title}</h3>
                 <p className="mt-2 text-gray-600">{body}</p>
               </motion.div>
             ))}
@@ -242,7 +242,7 @@ export default function LearnMore() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          className="text-3xl md:text-4xl font-bold text-center text-[#0b2c6b]"
+          className="text-3xl md:text-4xl font-bold text-center text-[#450b6b]"
         >
           How It Works
         </motion.h2>
@@ -261,13 +261,13 @@ export default function LearnMore() {
               variants={fadeUp}
               className="relative flex flex-col items-center text-center"
             >
-              <span className="relative z-10 inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-primary text-white shadow-[0_10px_24px_rgba(0,0,255,0.3)]">
+              <span className="relative z-10 inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-primary text-white shadow-[0_10px_24px_rgba(130,10,209,0.3)]">
                 <Icon size={26} />
               </span>
               <span className="mt-4 text-xs font-semibold uppercase tracking-wider text-primary">
                 Step {i + 1}
               </span>
-              <h3 className="mt-1 text-lg font-semibold text-[#0b2c6b]">{title}</h3>
+              <h3 className="mt-1 text-lg font-semibold text-[#450b6b]">{title}</h3>
               <p className="mt-2 max-w-xs text-gray-600">{body}</p>
             </motion.div>
           ))}
@@ -281,7 +281,7 @@ export default function LearnMore() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#0b2c6b] to-primary px-6 py-14 md:px-16 md:py-16 text-center text-white"
+          className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#450b6b] to-primary px-6 py-14 md:px-16 md:py-16 text-center text-white"
         >
           <div className="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-white/10 blur-2xl" />
           <div className="absolute -bottom-24 -left-16 w-72 h-72 rounded-full bg-white/10 blur-2xl" />
