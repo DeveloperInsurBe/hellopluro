@@ -23,7 +23,7 @@ const steps = [
     id: 3,
     title: "Step 3: Receive Your Blocking Confirmation",
     description:
-      "Receive all necessary visa documents quickly and securely from Pluro.",
+      "Receive all necessary visa documents quickly and securely from InsurBe.",
     image: "/images_assets/studenttab.jpg",
   },
 ];
@@ -80,7 +80,7 @@ export default function StepsSection() {
             className="mt-6 flex items-center justify-center gap-6"
           >
             <button className="bg-primary hover:hover:bg-primary-dark  text-white px-5 py-2 rounded-lg text-sm">
-              Get Pluro Plus Package
+              Get InsurBe Plus Package
             </button>
 
             <button className="text-primary text-sm font-medium">

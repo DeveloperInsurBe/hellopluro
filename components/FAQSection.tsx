@@ -14,7 +14,7 @@ const faqs = [
     a: "Most non-EU students and visa applicants are required to open a blocked account.",
   },
   {
-    q: "How can I open a blocked account with Pluro?",
+    q: "How can I open a blocked account with InsurBe?",
     a: "You can apply online in just a few steps.",
   },
   {

@@ -42,7 +42,7 @@ export default function PartnersCTA() {
           <p className="mt-4 text-white/90 text-lg max-w-md leading-relaxed">
             Are you offering products or services that help students? Let’s join
             hands and grow together with{" "}
-            <span className="font-semibold">Pluro</span>.
+            <span className="font-semibold">InsurBe</span>.
           </p>
 
           {/* 🔥 EMAIL CTA */}
@@ -51,10 +51,10 @@ export default function PartnersCTA() {
             <p className="text-lg">
               Just write us at{" "}
               <a
-                href="mailto:partner@pluro.com"
+                href="mailto:info@insurbe.com"
                 className="underline font-semibold hover:text-white/80"
               >
-                partner@pluro.com
+                info@insurbe.com
               </a>
             </p>
           </div>

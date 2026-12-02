@@ -34,7 +34,7 @@ export default function HeroSectionHome() {
             className="mt-6 text-gray-600 text-lg max-w-lg"
           >
             Get your blocked account and health insurance from one trusted
-            source. <span className="font-semibold text-primary">Pluro</span>{" "}
+            source. <span className="font-semibold text-primary">InsurBe</span>{" "}
             simplifies your entire visa process - fast, secure, and officially
             approved for your study in Germany.
           </motion.p>
@@ -87,7 +87,7 @@ export default function HeroSectionHome() {
             >
               <Image
                 src="/images_assets/students1.jpg"
-                alt="Student preparing German visa journey with Pluro"
+                alt="Student preparing German visa journey with InsurBe"
                 fill
                 sizes="(max-width: 1024px) 90vw, 40vw"
                 className="object-cover"

@@ -121,13 +121,13 @@ export default function Navbar() {
             }}
           >
             <Image
-              src="/pluro-logo-v2.png"
-              alt="Pluro"
-              width={1731}
-              height={440}
+              src="/insurbe-blocked-account-logo.svg"
+              alt="InsurBe Blocked Account"
+              width={108}
+              height={52}
               priority
               style={{
-                height: "30px",
+                height: "46px",
                 width: "auto",
                 objectFit: "contain",
               }}

@@ -36,14 +36,14 @@ export default function About() {
             variants={fadeUp}
             className="text-4xl md:text-6xl font-bold text-[#0b2c6b] leading-tight"
           >
-            About <span className="text-primary">Pluro</span>
+            About <span className="text-primary">InsurBe</span>
           </motion.h1>
 
           <motion.p
             variants={fadeUp}
             className="mt-6 text-gray-700 text-lg max-w-lg"
           >
-            Pluro is built to simplify one of the most stressful parts of
+            InsurBe is built to simplify one of the most stressful parts of
             studying abroad — your visa process. From blocked accounts to health
             insurance, we bring everything together in one seamless platform.
           </motion.p>
@@ -189,7 +189,7 @@ export default function About() {
           viewport={{ once: true }}
           className="text-gray-600 max-w-2xl mx-auto"
         >
-          Pluro is building a next-generation platform to support international
+          InsurBe is building a next-generation platform to support international
           students moving to Germany — combining speed, clarity, and trust in
           one place.
         </motion.p>

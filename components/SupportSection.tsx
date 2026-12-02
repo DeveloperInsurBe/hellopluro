@@ -55,7 +55,7 @@ export default function SupportSection() {
               variants={fadeUp}
               className="mt-6 text-white/90 text-lg max-w-xl"
             >
-              At Pluro, we know that visa processes can feel overwhelming. Our
+              At InsurBe, we know that visa processes can feel overwhelming. Our
               expert support team is here to guide you every step of the way.
             </motion.p>
 

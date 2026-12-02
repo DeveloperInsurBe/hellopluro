@@ -77,7 +77,7 @@ export default function AppDownloadSection() {
               variants={fadeUp}
               className="inline-block text-sm font-semibold tracking-wide uppercase text-primary bg-primary-light px-3 py-1 rounded-full"
             >
-              Pluro App
+              InsurBe App
             </motion.span>
 
             <motion.h2
@@ -114,7 +114,7 @@ export default function AppDownloadSection() {
 
               <motion.a
                 href="/pluro.apk"
-                download="Pluro.apk"
+                download="InsurBe.apk"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.96 }}
                 className="inline-flex items-center gap-3 bg-black text-white pl-4 pr-6 py-2.5 rounded-xl border border-gray-700 shadow-md"
@@ -142,7 +142,7 @@ export default function AppDownloadSection() {
             <div className="relative w-full max-w-[440px] h-[540px] rounded-[28px] overflow-hidden bg-primary shadow-[0_20px_60px_rgba(0,0,255,0.18)] border border-primary/20">
               <Image
                 src="/images_assets/studenttab.jpg"
-                alt="Student managing her German visa steps in the Pluro app"
+                alt="Student managing her German visa steps in the InsurBe app"
                 fill
                 sizes="440px"
                 className="object-cover object-[60%_center]"
@@ -156,7 +156,7 @@ export default function AppDownloadSection() {
               className="absolute bottom-10 left-6 bg-white/95 backdrop-blur px-4 py-3 rounded-2xl border border-primary/20 shadow-[0_12px_28px_rgba(0,0,255,0.14)]"
             >
               <p className="text-xs text-gray-500">Now available</p>
-              <p className="text-sm font-semibold text-gray-800">Pluro for Android</p>
+              <p className="text-sm font-semibold text-gray-800">InsurBe for Android</p>
             </motion.div>
           </motion.div>
         </div>
@@ -203,7 +203,7 @@ export default function AppDownloadSection() {
                 Coming Soon on iOS
               </h3>
               <p className="mt-3 text-gray-600">
-                The Pluro app for iPhone is on its way. Meanwhile, download it
+                The InsurBe app for iPhone is on its way. Meanwhile, download it
                 for Android or continue on our website.
               </p>
 

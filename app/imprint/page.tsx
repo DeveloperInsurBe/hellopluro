@@ -28,10 +28,10 @@ export default function ImprintPage() {
             <p>
               Email:{" "}
               <a
-                href="mailto:enquiries@insurbe.com"
+                href="mailto:info@insurbe.com"
                 className="text-primary hover:underline"
               >
-                enquiries@insurbe.com
+                info@insurbe.com
               </a>
             </p>
           </Section>

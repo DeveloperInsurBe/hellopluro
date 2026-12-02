@@ -446,7 +446,7 @@ export default function BlockedAccountApplicationFlow({
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <p className="text-[11px] tracking-[0.14em] uppercase text-[#4b5b77] font-medium">
-                      PLURO BLOCKED ACCOUNT
+                      INSURBE BLOCKED ACCOUNT
                     </p>
                     <h2 className="mt-1 text-xl md:text-2xl font-semibold tracking-tight text-[#0b1b33]">
                       {stepTitle.short}

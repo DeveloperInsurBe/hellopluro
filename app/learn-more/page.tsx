@@ -69,21 +69,21 @@ export default function LearnMore() {
               className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-white px-4 py-1.5 text-sm font-semibold text-primary shadow-sm"
             >
               <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-              About Pluro
+              About InsurBe
             </motion.span>
 
             <motion.h1
               variants={fadeUp}
               className="mt-6 text-4xl md:text-6xl font-bold leading-tight text-[#0b2c6b]"
             >
-              Learn More About <span className="text-primary">Pluro</span>
+              Learn More About <span className="text-primary">InsurBe</span>
             </motion.h1>
 
             <motion.p
               variants={fadeUp}
               className="mt-6 text-gray-700 text-lg max-w-lg"
             >
-              Pluro is your trusted partner for managing your visa requirements in
+              InsurBe is your trusted partner for managing your visa requirements in
               Germany — from blocked accounts to health insurance, all in one
               place.
             </motion.p>
@@ -197,7 +197,7 @@ export default function LearnMore() {
         </motion.div>
       </section>
 
-      {/* WHY CHOOSE PLURO */}
+      {/* WHY CHOOSE INSURBE */}
       <section className="bg-[#f5f7ff] py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-5 md:px-6">
           <motion.h2
@@ -207,7 +207,7 @@ export default function LearnMore() {
             viewport={{ once: true }}
             className="text-3xl md:text-4xl font-bold text-center text-[#0b2c6b]"
           >
-            Why Choose Pluro?
+            Why Choose InsurBe?
           </motion.h2>
 
           <motion.div
