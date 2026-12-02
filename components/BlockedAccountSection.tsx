@@ -81,7 +81,7 @@ export default function BlockedAccountSection() {
 
   return (
     <section
-      className="w-full bg-[#EEF2FB] px-6 py-24 text-[#0B1B33] overflow-hidden"
+      className="w-full bg-[#F6EEFB] px-6 py-24 text-[#0B1B33] overflow-hidden"
       style={{
         backgroundImage:
           "radial-gradient(circle at 1px 1px, rgba(11,27,51,0.07) 1px, transparent 0)",
@@ -91,11 +91,11 @@ export default function BlockedAccountSection() {
       <div className="mx-auto grid max-w-[1160px] grid-cols-1 items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-[72px]">
         <div ref={leftRef}>
           <div
-            className={`inline-flex items-center gap-2 rounded-full border border-[rgba(47,90,245,0.2)] bg-[#E7ECFE] px-[14px] py-[7px] text-[12px] uppercase tracking-[0.06em] text-[#16308C] transition-all duration-700 ${
+            className={`inline-flex items-center gap-2 rounded-full border border-[rgba(166,47,245,0.2)] bg-[#F5E7FE] px-[14px] py-[7px] text-[12px] uppercase tracking-[0.06em] text-[#5D168C] transition-all duration-700 ${
               leftVisible ? "translate-y-0 opacity-100" : "translate-y-[14px] opacity-0"
             }`}
           >
-            <span className="h-[6px] w-[6px] rounded-full bg-[#2F5AF5]" />
+            <span className="h-[6px] w-[6px] rounded-full bg-[#A62FF5]" />
             Blocked account estimator
           </div>
 
@@ -104,7 +104,7 @@ export default function BlockedAccountSection() {
               leftVisible ? "translate-y-0 opacity-100" : "translate-y-[18px] opacity-0"
             }`}
           >
-            Smart visa budgeting, <em className="text-[#2F5AF5] not-italic">designed with clarity</em>
+            Smart visa budgeting, <em className="text-[#A62FF5] not-italic">designed with clarity</em>
           </h2>
 
           <p
@@ -125,12 +125,12 @@ export default function BlockedAccountSection() {
             ].map((chip, i) => (
               <span
                 key={chip.text}
-                className={`inline-flex items-center gap-[7px] rounded-[10px] border border-[#DCE2F3] bg-white px-[13px] py-[8px] text-[13px] font-medium text-[#0B1B33] transition-all duration-500 hover:border-[#2F5AF5] hover:shadow-[0_4px_14px_rgba(47,90,245,0.14)] ${
+                className={`inline-flex items-center gap-[7px] rounded-[10px] border border-[#EADCF3] bg-white px-[13px] py-[8px] text-[13px] font-medium text-[#0B1B33] transition-all duration-500 hover:border-[#A62FF5] hover:shadow-[0_4px_14px_rgba(166,47,245,0.14)] ${
                   leftVisible ? "translate-y-0 opacity-100" : "translate-y-[14px] opacity-0"
                 }`}
                 style={{ transitionDelay: `${240 + i * 80}ms` }}
               >
-                <span className="text-[#2F5AF5]">{chip.icon}</span>
+                <span className="text-[#A62FF5]">{chip.icon}</span>
                 {chip.text}
               </span>
             ))}
@@ -144,12 +144,12 @@ export default function BlockedAccountSection() {
             <button
               type="button"
               onClick={() => router.push("/blocked-account/application")}
-              className="inline-flex cursor-pointer items-center gap-2 rounded-[12px] bg-[#0B1B33] px-6 py-[14px] text-[15px] font-semibold text-white shadow-[0_1px_0_rgba(0,0,0,0.04)] transition-all duration-200 hover:-translate-y-[2px] hover:bg-[#2F5AF5] hover:shadow-[0_10px_20px_rgba(47,90,245,0.3)] active:translate-y-0"
+              className="inline-flex cursor-pointer items-center gap-2 rounded-[12px] bg-[#0B1B33] px-6 py-[14px] text-[15px] font-semibold text-white shadow-[0_1px_0_rgba(0,0,0,0.04)] transition-all duration-200 hover:-translate-y-[2px] hover:bg-[#A62FF5] hover:shadow-[0_10px_20px_rgba(166,47,245,0.3)] active:translate-y-0"
             >
               Start my blocked account
               <ArrowRight size={16} />
             </button>
-            <button className="inline-flex items-center gap-[6px] border-b-[1.5px] border-[#0B1B33] bg-transparent px-0 py-1 text-[15px] font-semibold text-[#0B1B33] transition-all duration-200 hover:gap-[10px] hover:border-[#2F5AF5] hover:text-[#2F5AF5]">
+            <button className="inline-flex items-center gap-[6px] border-b-[1.5px] border-[#0B1B33] bg-transparent px-0 py-1 text-[15px] font-semibold text-[#0B1B33] transition-all duration-200 hover:gap-[10px] hover:border-[#A62FF5] hover:text-[#A62FF5]">
               See how it works
             </button>
           </div>
@@ -161,13 +161,13 @@ export default function BlockedAccountSection() {
             cardVisible ? "translate-y-0 scale-100 opacity-100" : "translate-y-7 scale-[0.98] opacity-0"
           }`}
         >
-          <div className="overflow-hidden rounded-[22px] border border-[#DCE2F3] bg-white shadow-[0_30px_60px_-30px_rgba(11,27,51,0.3),0_4px_14px_rgba(11,27,51,0.08)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_40px_70px_-30px_rgba(11,27,51,0.34),0_6px_18px_rgba(11,27,51,0.1)]">
-            <div className="flex items-center justify-between gap-3 bg-gradient-to-r from-[#0B1B33] to-[#16308C] px-5 py-4 sm:px-[26px] sm:py-5">
+          <div className="overflow-hidden rounded-[22px] border border-[#EADCF3] bg-white shadow-[0_30px_60px_-30px_rgba(11,27,51,0.3),0_4px_14px_rgba(11,27,51,0.08)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_40px_70px_-30px_rgba(11,27,51,0.34),0_6px_18px_rgba(11,27,51,0.1)]">
+            <div className="flex items-center justify-between gap-3 bg-gradient-to-r from-[#0B1B33] to-[#5D168C] px-5 py-4 sm:px-[26px] sm:py-5">
               <span className="inline-flex items-center gap-2 text-[12px] tracking-[0.05em] text-[rgba(255,255,255,0.65)]">
-                <span className="h-[7px] w-[7px] rounded-full bg-[#6EA8FE] shadow-[0_0_0_0_rgba(110,168,254,0.6)] animate-pulse" />
+                <span className="h-[7px] w-[7px] rounded-full bg-[#C56EFE] shadow-[0_0_0_0_rgba(197,110,254,0.6)] animate-pulse" />
                 Live estimate
               </span>
-              <span className="rounded-full border border-[rgba(157,187,255,0.4)] px-[9px] py-1 text-[11px] text-[#9DBBFF]">
+              <span className="rounded-full border border-[rgba(216,157,255,0.4)] px-[9px] py-1 text-[11px] text-[#D89DFF]">
                 Real-time total
               </span>
             </div>
@@ -178,7 +178,7 @@ export default function BlockedAccountSection() {
                   <label className="mb-2 inline-flex items-center gap-[5px] text-[11px] uppercase tracking-[0.04em] text-[#8891A8]">
                     Monthly amount
                   </label>
-                  <div className="flex items-baseline gap-[6px] rounded-[12px] border-[1.5px] border-[#DCE2F3] px-[14px] py-3 transition-all duration-200 focus-within:border-[#2F5AF5] focus-within:shadow-[0_0_0_4px_#E7ECFE]">
+                  <div className="flex items-baseline gap-[6px] rounded-[12px] border-[1.5px] border-[#EADCF3] px-[14px] py-3 transition-all duration-200 focus-within:border-[#A62FF5] focus-within:shadow-[0_0_0_4px_#F5E7FE]">
                     <span className="text-[15px] text-[#8891A8]">
                       EUR
                     </span>
@@ -196,9 +196,9 @@ export default function BlockedAccountSection() {
                   <label className="mb-2 inline-flex items-center gap-[5px] text-[11px] uppercase tracking-[0.04em] text-[#8891A8]">
                     <Info size={12} /> Duration
                   </label>
-                  <div className="relative grid h-11 grid-cols-4 rounded-[12px] border-[1.5px] border-[#DCE2F3] bg-[#E7ECFE] p-1">
+                  <div className="relative grid h-11 grid-cols-4 rounded-[12px] border-[1.5px] border-[#EADCF3] bg-[#F5E7FE] p-1">
                     <div
-                      className="absolute bottom-1 left-1 top-1 rounded-[9px] bg-gradient-to-r from-[#0B1B33] to-[#2F5AF5] shadow-[0_4px_10px_rgba(47,90,245,0.35)] transition-transform duration-300"
+                      className="absolute bottom-1 left-1 top-1 rounded-[9px] bg-gradient-to-r from-[#0B1B33] to-[#A62FF5] shadow-[0_4px_10px_rgba(166,47,245,0.35)] transition-transform duration-300"
                       style={{
                         width: "calc(25% - 4px)",
                         transform: `translateX(${durationIndex * 100}%)`,
@@ -220,13 +220,13 @@ export default function BlockedAccountSection() {
               </div>
 
               <div className="relative mb-1 mt-[22px] h-7">
-                <div className="absolute left-[26px] right-[26px] top-1/2 -translate-y-1/2 border-t-[1.5px] border-dashed border-[#DCE2F3]" />
-                <span className="absolute -left-[10px] top-1/2 h-5 w-5 -translate-y-1/2 rounded-full bg-[#EEF2FB]" />
-                <span className="absolute -right-[10px] top-1/2 h-5 w-5 -translate-y-1/2 rounded-full bg-[#EEF2FB]" />
+                <div className="absolute left-[26px] right-[26px] top-1/2 -translate-y-1/2 border-t-[1.5px] border-dashed border-[#EADCF3]" />
+                <span className="absolute -left-[10px] top-1/2 h-5 w-5 -translate-y-1/2 rounded-full bg-[#F6EEFB]" />
+                <span className="absolute -right-[10px] top-1/2 h-5 w-5 -translate-y-1/2 rounded-full bg-[#F6EEFB]" />
               </div>
 
               <div className="px-0 pb-[10px] pt-1 sm:px-[26px]">
-                <div className="flex items-center justify-between gap-3 border-b border-[#EEF1FA] py-[11px]">
+                <div className="flex items-center justify-between gap-3 border-b border-[#F5EEFA] py-[11px]">
                   <span className="inline-flex items-center gap-[6px] text-[13.5px] text-[#4C5C7A] sm:text-[14.5px]">
                     <span className="w-[14px] text-[#8891A8]">
                       =
@@ -237,7 +237,7 @@ export default function BlockedAccountSection() {
                     EUR {fmt(required)}
                   </span>
                 </div>
-                <div className="flex items-center justify-between gap-3 border-b border-[#EEF1FA] py-[11px]">
+                <div className="flex items-center justify-between gap-3 border-b border-[#F5EEFA] py-[11px]">
                   <span className="inline-flex items-center gap-[6px] text-[13.5px] text-[#4C5C7A] sm:text-[14.5px]">
                     <span className="w-[14px] text-[#8891A8]">
                       +
@@ -248,7 +248,7 @@ export default function BlockedAccountSection() {
                     EUR {fmt(BUFFER)}
                   </span>
                 </div>
-                <div className="flex items-center justify-between gap-3 border-b border-[#EEF1FA] py-[11px]">
+                <div className="flex items-center justify-between gap-3 border-b border-[#F5EEFA] py-[11px]">
                   <span className="inline-flex items-center gap-[6px] text-[13.5px] text-[#4C5C7A] sm:text-[14.5px]">
                     <span className="w-[14px] text-[#8891A8]">
                       +
@@ -273,7 +273,7 @@ export default function BlockedAccountSection() {
               </div>
             </div>
 
-            <div className="mx-5 mb-5 mt-[14px] flex flex-col items-start justify-between gap-1 rounded-2xl bg-gradient-to-r from-[#16308C] to-[#2F5AF5] px-5 py-5 text-white sm:mx-[26px] sm:mb-[26px] sm:flex-row sm:items-end sm:gap-3 sm:px-[22px]">
+            <div className="mx-5 mb-5 mt-[14px] flex flex-col items-start justify-between gap-1 rounded-2xl bg-gradient-to-r from-[#5D168C] to-[#A62FF5] px-5 py-5 text-white sm:mx-[26px] sm:mb-[26px] sm:flex-row sm:items-end sm:gap-3 sm:px-[22px]">
               <span className="text-[13px] leading-[1.4] opacity-85 sm:max-w-[130px]">
                 Total blocked amount, due at setup
               </span>

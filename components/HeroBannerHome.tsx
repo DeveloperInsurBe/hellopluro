@@ -38,7 +38,7 @@ export default function HeroBannerHome() {
     */}
     <section
       style={{ marginTop: -NAVBAR_OFFSET }}
-      className="relative w-full overflow-hidden bg-gradient-to-b from-[#0a4fbf] to-[#0980d8] lg:bg-none lg:min-h-[764px] lg:flex lg:items-center"
+      className="relative w-full overflow-hidden bg-gradient-to-b from-[#770abf] to-[#8609d8] lg:bg-none lg:min-h-[764px] lg:flex lg:items-center"
     >
       {/* DESKTOP BACKGROUND IMAGE */}
       <motion.div
@@ -58,7 +58,7 @@ export default function HeroBannerHome() {
       </motion.div>
 
       {/* DESKTOP OVERLAY — keep text readable */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#0a2a8f]/70 via-[#0a2a8f]/25 to-transparent hidden lg:block" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#5a0a8f]/70 via-[#5a0a8f]/25 to-transparent hidden lg:block" />
       {/* Soft shadow behind the text, fading out towards the right */}
       <div className="absolute inset-0 hidden lg:block bg-[radial-gradient(ellipse_55%_65%_at_28%_52%,rgba(4,18,70,0.42)_0%,rgba(4,18,70,0.18)_45%,transparent_75%)]" />
 

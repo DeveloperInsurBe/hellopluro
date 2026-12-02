@@ -63,7 +63,7 @@ export default function StudentBenefits() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true }}
-            className="text-2xl md:text-4xl font-bold text-[#0b2c6b] mb-10"
+            className="text-2xl md:text-4xl font-bold text-[#450b6b] mb-10"
           >
             <span className="text-primary">#</span> Student{" "}
             <span className="font-extrabold">Benefits</span>
@@ -97,7 +97,7 @@ export default function StudentBenefits() {
 
                 {/* TEXT */}
                 <div>
-                  <h3 className="text-lg md:text-xl font-semibold text-[#0b2c6b]">
+                  <h3 className="text-lg md:text-xl font-semibold text-[#450b6b]">
                     {item.title}
                   </h3>
                   <p className="text-gray-600 mt-2 text-sm md:text-base leading-relaxed max-w-md">

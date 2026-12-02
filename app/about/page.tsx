@@ -34,7 +34,7 @@ export default function About() {
         >
           <motion.h1
             variants={fadeUp}
-            className="text-4xl md:text-6xl font-bold text-[#0b2c6b] leading-tight"
+            className="text-4xl md:text-6xl font-bold text-[#450b6b] leading-tight"
           >
             About <span className="text-primary">InsurBe</span>
           </motion.h1>
@@ -80,7 +80,7 @@ export default function About() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          className="text-3xl md:text-4xl font-bold text-[#0b2c6b] mb-12 text-center"
+          className="text-3xl md:text-4xl font-bold text-[#450b6b] mb-12 text-center"
         >
           Our Core Values
         </motion.h2>
@@ -112,7 +112,7 @@ export default function About() {
               whileHover={{ y: -6 }}
               className="bg-white rounded-2xl p-6 shadow-md border border-gray-100"
             >
-              <h3 className="text-xl font-semibold text-[#0b2c6b]">
+              <h3 className="text-xl font-semibold text-[#450b6b]">
                 {item.title}
               </h3>
               <p className="mt-3 text-gray-600 text-sm">{item.desc}</p>
@@ -149,7 +149,7 @@ export default function About() {
         >
           <motion.h2
             variants={fadeUp}
-            className="text-3xl md:text-4xl font-bold text-[#0b2c6b]"
+            className="text-3xl md:text-4xl font-bold text-[#450b6b]"
           >
             Global Vision, Local Expertise
           </motion.h2>
@@ -177,7 +177,7 @@ export default function About() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          className="text-3xl md:text-4xl font-bold text-[#0b2c6b] mb-6"
+          className="text-3xl md:text-4xl font-bold text-[#450b6b] mb-6"
         >
           Our Journey
         </motion.h2>

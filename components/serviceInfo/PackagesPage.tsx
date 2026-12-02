@@ -39,7 +39,7 @@ export default function PackagesPage() {
   return (
     <div className="bg-white">
       {/* CENTERED HERO */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#eef0ff] to-white">
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#f8eeff] to-white">
         <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[700px] h-[700px] rounded-full bg-primary/10 blur-3xl" />
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -66,7 +66,7 @@ export default function PackagesPage() {
           transition={{ duration: 0.7, delay: 0.2 }}
           className="relative max-w-5xl mx-auto px-5 md:px-6 mt-12"
         >
-          <div className="relative h-[220px] md:h-[380px] rounded-3xl overflow-hidden shadow-[0_30px_60px_-20px_rgba(0,0,255,0.3)]">
+          <div className="relative h-[220px] md:h-[380px] rounded-3xl overflow-hidden shadow-[0_30px_60px_-20px_rgba(130,10,209,0.3)]">
             <Image
               src="/images_assets/students2.jpg"
               alt="Two international students walking on campus"
@@ -92,7 +92,7 @@ export default function PackagesPage() {
               transition={{ duration: 0.5, delay: i * 0.1 }}
               className={`relative flex flex-col rounded-3xl p-8 transition hover:-translate-y-1 ${
                 plan.featured
-                  ? "bg-primary text-white shadow-[0_30px_60px_-20px_rgba(0,0,255,0.5)] lg:scale-[1.04]"
+                  ? "bg-primary text-white shadow-[0_30px_60px_-20px_rgba(130,10,209,0.5)] lg:scale-[1.04]"
                   : "bg-white border border-gray-200 text-gray-900 hover:border-primary/40"
               }`}
             >
@@ -135,7 +135,7 @@ export default function PackagesPage() {
       </section>
 
       {/* HOW IT WORKS */}
-      <section className="bg-[#f5f7ff] py-16 md:py-24">
+      <section className="bg-[#fbf5ff] py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-5 md:px-6 grid gap-12 lg:grid-cols-2 items-center">
           <div className="relative h-[300px] md:h-[440px] rounded-3xl overflow-hidden order-2 lg:order-1">
             <Image

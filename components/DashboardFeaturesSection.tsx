@@ -71,8 +71,8 @@ export default function DashboardFeaturesSection() {
           viewport={{ once: true, margin: "-100px" }}
           className="text-3xl md:text-5xl font-bold mb-16 leading-tight"
         >
-          <span className="text-[#0b2c6b] font-extrabold">1 Dashboard</span>{" "}
-          <span className="text-[#0b2c6b]/70">, many functions</span>
+          <span className="text-[#450b6b] font-extrabold">1 Dashboard</span>{" "}
+          <span className="text-[#450b6b]/70">, many functions</span>
         </motion.h2>
 
         <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -103,14 +103,14 @@ export default function DashboardFeaturesSection() {
                   <h3
                     className={`text-xl md:text-2xl transition-all ${
                       isActive
-                        ? "font-bold text-[#0b2c6b]"
-                        : "text-[#0b2c6b]"
+                        ? "font-bold text-[#450b6b]"
+                        : "text-[#450b6b]"
                     }`}
                   >
                     {item.title}
                   </h3>
 
-                  <p className="mt-2 text-[#0b2c6b]/70 text-sm md:text-base max-w-md">
+                  <p className="mt-2 text-[#450b6b]/70 text-sm md:text-base max-w-md">
                     {item.description}
                   </p>
                 </motion.div>

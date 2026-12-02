@@ -115,7 +115,7 @@ export default function TravelInsurancePage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="group rounded-2xl border border-gray-200 p-6 transition hover:border-primary hover:shadow-[0_12px_30px_rgba(0,0,255,0.12)]"
+              className="group rounded-2xl border border-gray-200 p-6 transition hover:border-primary hover:shadow-[0_12px_30px_rgba(130,10,209,0.12)]"
             >
               <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary-light text-primary transition group-hover:bg-primary group-hover:text-white">
                 <Icon size={22} />
@@ -128,7 +128,7 @@ export default function TravelInsurancePage() {
       </section>
 
       {/* JOURNEY TIMELINE */}
-      <section className="bg-[#f5f7ff] py-16 md:py-24">
+      <section className="bg-[#fbf5ff] py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-5 md:px-6">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-800 text-center">
             Your journey, fully covered
@@ -144,7 +144,7 @@ export default function TravelInsurancePage() {
                 transition={{ duration: 0.5, delay: i * 0.12 }}
                 className="relative flex md:flex-col items-start md:items-center gap-4 md:text-center"
               >
-                <span className="relative z-10 inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-primary text-white font-bold shadow-[0_8px_20px_rgba(0,0,255,0.3)]">
+                <span className="relative z-10 inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-primary text-white font-bold shadow-[0_8px_20px_rgba(130,10,209,0.3)]">
                   {j.step}
                 </span>
                 <div>
@@ -159,7 +159,7 @@ export default function TravelInsurancePage() {
 
       {/* CTA */}
       <section className="max-w-7xl mx-auto px-5 md:px-6 py-16 md:py-20">
-        <div className="grid md:grid-cols-2 overflow-hidden rounded-3xl border border-primary/20 bg-white shadow-[0_20px_60px_rgba(0,0,255,0.08)]">
+        <div className="grid md:grid-cols-2 overflow-hidden rounded-3xl border border-primary/20 bg-white shadow-[0_20px_60px_rgba(130,10,209,0.08)]">
           <div className="relative min-h-[260px] md:min-h-[340px]">
             <Image
               src="/images_assets/field-partner.jpg"

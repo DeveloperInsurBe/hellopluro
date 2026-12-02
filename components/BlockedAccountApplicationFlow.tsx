@@ -442,7 +442,7 @@ export default function BlockedAccountApplicationFlow({
                   : "mx-auto min-h-[88vh] max-w-[1240px] rounded-3xl border border-[#dbe1ea] bg-white shadow-[0_16px_40px_rgba(6,24,44,0.12)] overflow-hidden flex flex-col"
               }
             >
-              <div className="border-b border-[#e7ecf3] px-5 md:px-8 py-4 md:py-5 bg-[#fbfdff]">
+              <div className="border-b border-[#e7ecf3] px-5 md:px-8 py-4 md:py-5 bg-[#fdfbff]">
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <p className="text-[11px] tracking-[0.14em] uppercase text-[#4b5b77] font-medium">
@@ -460,7 +460,7 @@ export default function BlockedAccountApplicationFlow({
                     <button
                       type="button"
                       onClick={closeFlow}
-                      className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#d6deea] text-[#475a7c] hover:bg-[#f5f8fc] transition"
+                      className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#d6deea] text-[#475a7c] hover:bg-[#f9f5fc] transition"
                       aria-label="Close form"
                     >
                       <X size={18} />
@@ -496,7 +496,7 @@ export default function BlockedAccountApplicationFlow({
                             </span>
                           </div>
                           {index < STEPS.length - 1 && (
-                            <div className={`mx-2 h-[1px] flex-1 ${index < currentIndex ? "bg-primary" : "bg-[#e7edf6]"}`} />
+                            <div className={`mx-2 h-[1px] flex-1 ${index < currentIndex ? "bg-primary" : "bg-[#f0e7f6]"}`} />
                           )}
                         </div>
                       );
@@ -505,7 +505,7 @@ export default function BlockedAccountApplicationFlow({
                 </div>
               </div>
 
-              <div className="flex-1 overflow-auto px-4 md:px-8 py-5 md:py-7 bg-[#fcfdff]">
+              <div className="flex-1 overflow-auto px-4 md:px-8 py-5 md:py-7 bg-[#fefcff]">
                 <AnimatePresence mode="wait">
                   <motion.div
                     key={currentStep}
@@ -711,7 +711,7 @@ export default function BlockedAccountApplicationFlow({
                           </div>
 
                           {passportPreview && (
-                            <div className="mt-4 rounded-xl border border-[#d9e1ec] overflow-hidden bg-[#f8faff]">
+                            <div className="mt-4 rounded-xl border border-[#d9e1ec] overflow-hidden bg-[#fcf8ff]">
                               {/* eslint-disable-next-line @next/next/no-img-element */}
                               <img src={passportPreview} alt="Passport preview" className="w-full max-h-[280px] object-cover" />
                             </div>
@@ -786,7 +786,7 @@ export default function BlockedAccountApplicationFlow({
                     {currentStep === "faceVerification" && (
                       <div className="rounded-2xl border border-[#d9e1ec] bg-white overflow-hidden">
                         <div className="grid lg:grid-cols-[320px_1fr]">
-                          <div className="border-b lg:border-b-0 lg:border-r border-[#e6edf7] bg-[#f8fbff] p-5">
+                          <div className="border-b lg:border-b-0 lg:border-r border-[#f0e6f7] bg-[#fcf8ff] p-5">
                             <h3 className="text-3xl font-semibold leading-tight text-[#0b1b33]">Help us with Face Verification</h3>
                             <div className="mt-6 space-y-3">
                               <InstructionItem
@@ -808,13 +808,13 @@ export default function BlockedAccountApplicationFlow({
                             </div>
                           </div>
                           <div className="p-5 md:p-6">
-                            <div className="h-[320px] rounded-2xl border border-[#cfe0f8] bg-[#eaf4ff] flex items-center justify-center text-center px-6">
+                            <div className="h-[320px] rounded-2xl border border-[#e8cff8] bg-[#f7eaff] flex items-center justify-center text-center px-6">
                               {cameraDenied ? (
-                                <p className="text-[#1b3f73] max-w-xl">
+                                <p className="text-[#501b73] max-w-xl">
                                   Camera permission was denied. Allow camera access in browser settings, then tap Retry.
                                 </p>
                               ) : (
-                                <p className="text-[#1b3f73]">Camera ready. You can continue after short verification.</p>
+                                <p className="text-[#501b73]">Camera ready. You can continue after short verification.</p>
                               )}
                             </div>
 
@@ -938,7 +938,7 @@ export default function BlockedAccountApplicationFlow({
                     {currentStep === "payers" && (
                       <div className="space-y-5">
                         <div className="rounded-2xl border border-[#d9e1ec] bg-white overflow-hidden">
-                          <div className="grid grid-cols-2 md:grid-cols-7 text-xs uppercase tracking-wide text-[#71829f] border-b border-[#e6edf7]">
+                          <div className="grid grid-cols-2 md:grid-cols-7 text-xs uppercase tracking-wide text-[#71829f] border-b border-[#f0e6f7]">
                             <CellHead>Amount (per month)</CellHead>
                             <CellHead>Blocking period</CellHead>
                             <CellHead>Total amount</CellHead>
@@ -968,7 +968,7 @@ export default function BlockedAccountApplicationFlow({
                           <button
                             type="button"
                             onClick={addSponsor}
-                            className="inline-flex items-center gap-2 h-10 rounded-xl border border-[#d6deea] px-4 text-sm font-medium text-[#21395f] hover:bg-[#f6f9ff]"
+                            className="inline-flex items-center gap-2 h-10 rounded-xl border border-[#d6deea] px-4 text-sm font-medium text-[#46215f] hover:bg-[#fbf6ff]"
                           >
                             <Plus size={16} />
                             Add payer
@@ -1015,7 +1015,7 @@ export default function BlockedAccountApplicationFlow({
 
                     {currentStep === "review" && (
                       <div className="rounded-2xl border border-[#d9e1ec] bg-white p-5 md:p-6">
-                        <p className="text-sm text-[#0a84ae]">
+                        <p className="text-sm text-[#6d0aae]">
                           Please review your blocked account details carefully before submitting. Inaccuracies may delay processing.
                         </p>
 
@@ -1094,7 +1094,7 @@ export default function BlockedAccountApplicationFlow({
                     type="button"
                     onClick={goBack}
                     disabled={currentIndex === 0}
-                    className="h-11 min-w-[120px] rounded-xl border border-[#d0d9e8] bg-white px-5 text-sm font-medium text-[#22395d] disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#f7f9fd]"
+                    className="h-11 min-w-[120px] rounded-xl border border-[#d0d9e8] bg-white px-5 text-sm font-medium text-[#46225d] disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#fbf7fd]"
                   >
                     Back
                   </button>
@@ -1137,7 +1137,7 @@ function Field({
 }) {
   return (
     <div>
-      <label className="mb-2 block text-sm font-medium text-[#1a2f52]">{label}</label>
+      <label className="mb-2 block text-sm font-medium text-[#3c1a52]">{label}</label>
       {children}
       {error && <ErrorText>{error}</ErrorText>}
     </div>
@@ -1309,7 +1309,7 @@ function UploadDropZone({
   return (
     <div>
       <label className={`block rounded-xl border-2 border-dashed p-6 text-center cursor-pointer transition ${
-        error ? "border-[#e19a9a] bg-[#fff9f9]" : "border-[#d7e0ed] bg-[#fafcff] hover:border-primary/50"
+        error ? "border-[#e19a9a] bg-[#fff9f9]" : "border-[#d7e0ed] bg-[#fdfaff] hover:border-primary/50"
       }`}>
         <input
           type="file"
@@ -1320,9 +1320,9 @@ function UploadDropZone({
         <div className="mx-auto mb-3 h-10 w-10 rounded-lg border border-[#cfdaea] bg-white flex items-center justify-center text-[#526a90]">
           <Upload size={18} />
         </div>
-        <p className="text-base font-medium text-[#102a4f]">{title}</p>
+        <p className="text-base font-medium text-[#36104f]">{title}</p>
         <p className="text-sm text-[#6c7f9d] mt-1">{hint}</p>
-        {file && <p className="mt-2 text-xs text-[#0a5da8]">{file.name}</p>}
+        {file && <p className="mt-2 text-xs text-[#690aa8]">{file.name}</p>}
       </label>
       {error && <ErrorText>{error}</ErrorText>}
     </div>
@@ -1343,11 +1343,11 @@ function InstructionItem({
   return (
     <div className={`rounded-xl border p-3 ${active ? "border-primary/40 bg-primary/5" : "border-[#dce5f1] bg-white"}`}>
       <div className="flex items-center gap-3">
-        <span className="h-9 w-9 rounded-lg border border-[#c8d7eb] bg-white text-[#234a7e] inline-flex items-center justify-center">
+        <span className="h-9 w-9 rounded-lg border border-[#ddc8eb] bg-white text-[#5a237e] inline-flex items-center justify-center">
           {icon}
         </span>
         <div>
-          <p className="font-medium text-[#0f2950]">{title}</p>
+          <p className="font-medium text-[#360f50]">{title}</p>
           <p className="text-sm text-[#4f6382]">{description}</p>
         </div>
       </div>
@@ -1369,7 +1369,7 @@ function ReviewSection({
         {rows.map(([label, value]) => (
           <div key={`${title}-${label}`} className="grid grid-cols-[180px_1fr] gap-3 text-sm">
             <span className="text-[#7587a3]">{label}</span>
-            <span className="text-[#1a3255] font-medium break-words">{value || "-"}</span>
+            <span className="text-[#3e1a55] font-medium break-words">{value || "-"}</span>
           </div>
         ))}
       </div>
@@ -1378,11 +1378,11 @@ function ReviewSection({
 }
 
 function CellHead({ children }: { children: ReactNode }) {
-  return <div className="p-3 md:p-4 text-center border-r border-[#e6edf7] last:border-r-0">{children}</div>;
+  return <div className="p-3 md:p-4 text-center border-r border-[#f0e6f7] last:border-r-0">{children}</div>;
 }
 
 function CellBody({ children }: { children: ReactNode }) {
-  return <div className="p-3 md:p-4 text-center border-r border-[#eef3f9] last:border-r-0">{children}</div>;
+  return <div className="p-3 md:p-4 text-center border-r border-[#f5eef9] last:border-r-0">{children}</div>;
 }
 
 function ErrorText({ children }: { children: ReactNode }) {

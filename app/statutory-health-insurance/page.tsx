@@ -45,16 +45,16 @@ const highlights = [
 
 export default function StatutoryHealthInsurancePage() {
   return (
-    <div className="bg-[#f7fbff]">
+    <div className="bg-[#fcf7ff]">
       <section className="max-w-7xl mx-auto px-5 md:px-6 py-10 md:py-10">
         <div className="grid gap-7 xl:grid-cols-12">
           <div className="xl:col-span-8 space-y-6">
-            <article className="bg-white rounded-2xl border border-[#d9e8ff] shadow-[0_10px_30px_rgba(0,63,140,0.06)] p-6 md:p-8">
-              <h1 className="text-3xl md:text-[2.7rem] leading-tight  text-[#0b2c6b]">
+            <article className="bg-white rounded-2xl border border-[#f0d9ff] shadow-[0_10px_30px_rgba(84,0,140,0.06)] p-6 md:p-8">
+              <h1 className="text-3xl md:text-[2.7rem] leading-tight  text-[#450b6b]">
                 Statutory Health Insurance
               </h1>
-              <div className="h-px bg-[#d6e5ff] my-5" />
-              <div className="space-y-5 text-[#1e3562] text-lg leading-relaxed">
+              <div className="h-px bg-[#efd6ff] my-5" />
+              <div className="space-y-5 text-[#471e62] text-lg leading-relaxed">
                 <p>
                   Health insurance is mandatory if you live in Germany and
                   enroll at a university or begin vocational training. For most
@@ -72,23 +72,23 @@ export default function StatutoryHealthInsurancePage() {
                 {coverageItems.map((item) => (
                   <div
                     key={item}
-                    className="rounded-xl border border-[#dbebff] bg-[#f8fcff] px-4 py-3 flex items-start gap-3"
+                    className="rounded-xl border border-[#f1dbff] bg-[#fcf8ff] px-4 py-3 flex items-start gap-3"
                   >
                     <HeartPulse className="w-5 h-5 text-primary mt-0.5 shrink-0" />
-                    <p className="text-[#1f3f74] font-medium">{item}</p>
+                    <p className="text-[#521f74] font-medium">{item}</p>
                   </div>
                 ))}
               </div>
 
               <div className="mt-7">
-                <h2 className="text-2xl font-semibold text-[#0f3570]">
+                <h2 className="text-2xl font-semibold text-[#490f70]">
                   Who Can Apply
                 </h2>
                 <ul className="mt-4 space-y-2">
                   {eligibilityItems.map((item) => (
                     <li
                       key={item}
-                      className="flex gap-3 text-[#1f3f74] text-lg"
+                      className="flex gap-3 text-[#521f74] text-lg"
                     >
                       <span className="text-primary mt-1">-</span>
                       <span>{item}</span>
@@ -97,7 +97,7 @@ export default function StatutoryHealthInsurancePage() {
                 </ul>
               </div>
 
-              <div className="mt-7 bg-[#eaf6ff] border border-[#cbe6ff] rounded-xl p-4 md:p-5 text-[#1d3e77] text-lg">
+              <div className="mt-7 bg-[#f7eaff] border border-[#eacbff] rounded-xl p-4 md:p-5 text-[#531d77] text-lg">
                 If you are above 30, a language student, or have conditional
                 admission, private health insurance can be a better fit for visa
                 timelines.
@@ -111,14 +111,14 @@ export default function StatutoryHealthInsurancePage() {
               </div>
             </article>
 
-            <article className="bg-white rounded-2xl border border-[#8fd5ff] shadow-[0_10px_30px_rgba(0,63,140,0.06)] ">
+            <article className="bg-white rounded-2xl border border-[#d38fff] shadow-[0_10px_30px_rgba(84,0,140,0.06)] ">
               <div className="  p-6 md:p-8 -m-2 md:-m-3 overflow-hidden">
                 <div className="flex items-start justify-between gap-4 flex-wrap relative">
                   <div>
-                    <h2 className="text-3xl md:text-4xl font-bold text-[#0b2c6b]">
+                    <h2 className="text-3xl md:text-4xl font-bold text-[#450b6b]">
                       Highlights of DAK-Health
                     </h2>
-                    <span className="inline-flex mt-2 rounded-full bg-[#22d4a5] text-[#0a3f51] text-sm font-semibold px-4 py-1.5">
+                    <span className="inline-flex mt-2 rounded-full bg-[#22d4a5] text-[#350a51] text-sm font-semibold px-4 py-1.5">
                       Recommended for students & vocational trainees
                     </span>
                   </div>
@@ -138,13 +138,13 @@ export default function StatutoryHealthInsurancePage() {
                       return (
                         <div
                           key={item.title}
-                          className="rounded-2xl border border-[#dbe9ff] bg-white/90 px-4 py-4 flex gap-3 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_8px_22px_rgba(0,63,140,0.10)]"
+                          className="rounded-2xl border border-[#f1dbff] bg-white/90 px-4 py-4 flex gap-3 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_8px_22px_rgba(84,0,140,0.10)]"
                         >
-                          <span className="h-10 w-10 rounded-xl bg-[#e9f4ff] border border-[#cae3ff] flex items-center justify-center shrink-0">
+                          <span className="h-10 w-10 rounded-xl bg-[#f6e9ff] border border-[#eacaff] flex items-center justify-center shrink-0">
                             <Icon className="w-5 h-5 text-primary" />
                           </span>
-                          <p className="text-[#1f3f74] text-base leading-relaxed">
-                            <span className="font-semibold text-[#0b2c6b]">
+                          <p className="text-[#521f74] text-base leading-relaxed">
+                            <span className="font-semibold text-[#450b6b]">
                               {item.title}:
                             </span>{" "}
                             {item.body}
@@ -155,7 +155,7 @@ export default function StatutoryHealthInsurancePage() {
                   </div>
 
                   <div className="space-y-4">
-                    <div className="rounded-2xl border border-[#87cdfb] bg-[#ddf5ff] p-5 text-[#1f3f74] text-base">
+                    <div className="rounded-2xl border border-[#cd87fb] bg-[#f2ddff] p-5 text-[#521f74] text-base">
                       <ul className="space-y-3">
                         <li className="flex gap-3">
                           <FileCheck className="w-5 h-5 mt-1 shrink-0 text-primary" />
@@ -178,10 +178,10 @@ export default function StatutoryHealthInsurancePage() {
                   </div>
                 </div>
 
-                <div className="mt-7 pt-6 border-t border-[#d9e8ff] flex justify-end">
+                <div className="mt-7 pt-6 border-t border-[#f0d9ff] flex justify-end">
                   <Link
                     href="/statutory-health-insurance/book/pre-check?product=DAK"
-                    className="inline-flex items-center gap-2 rounded-xl border border-[#4e8dff] text-[#0b2c6b] font-semibold px-5 py-3 hover:bg-[#edf4ff] transition"
+                    className="inline-flex items-center gap-2 rounded-xl border border-[#b94eff] text-[#450b6b] font-semibold px-5 py-3 hover:bg-[#f8edff] transition"
                   >
                     Apply for Membership
                     <ArrowUpRight className="w-4 h-4" />
@@ -192,17 +192,17 @@ export default function StatutoryHealthInsurancePage() {
           </div>
 
           <aside className="xl:col-span-4 xl:sticky xl:top-24 self-start space-y-4">
-            <div className="bg-white rounded-2xl border border-[#d9e8ff] shadow-[0_10px_28px_rgba(0,63,140,0.08)] p-6">
-              <h3 className="text-2xl md:text-3xl leading-tight  text-[#0b2c6b]">
+            <div className="bg-white rounded-2xl border border-[#f0d9ff] shadow-[0_10px_28px_rgba(84,0,140,0.08)] p-6">
+              <h3 className="text-2xl md:text-3xl leading-tight  text-[#450b6b]">
                 What makes InsurBe stand out
               </h3>
               <ul className="mt-4 space-y-2">
                 {standOutPoints.map((point) => (
                   <li
                     key={point}
-                    className="flex gap-3 text-[#1f3f74]/90 text-md leading-snug"
+                    className="flex gap-3 text-[#521f74]/90 text-md leading-snug"
                   >
-                    <Check className="w-5 h-5 mt-1 text-[#0000FF] shrink-0" />
+                    <Check className="w-5 h-5 mt-1 text-[#820AD1] shrink-0" />
                     <span>{point}</span>
                   </li>
                 ))}
@@ -210,7 +210,7 @@ export default function StatutoryHealthInsurancePage() {
             </div>
 
             <div className=" ">
-              <p className="rounded-xl bg-[#eaf7ff] border border-[#cde8ff] p-4 text-sm text-[#2472ad] leading-relaxed">
+              <p className="rounded-xl bg-[#f7eaff] border border-[#ebcdff] p-4 text-sm text-[#7724ad] leading-relaxed">
                 By clicking on &quot;Apply for membership&quot;, you agree to
                 the forwarding of your application data to the respective health
                 insurance company and confirm that you have read and understood
@@ -229,25 +229,25 @@ export default function StatutoryHealthInsurancePage() {
         </div>
       </section>
 
-      <section className="bg-[#dff4ff] border-t border-[#c8e9ff]">
+      <section className="bg-[#f2dfff] border-t border-[#e9c8ff]">
         <div className="max-w-7xl mx-auto px-5 md:px-6 py-14 md:py-16 grid gap-9 md:grid-cols-2 items-center">
           <div>
-            <h2 className="text-3xl md:text-5xl font-bold text-[#05457f] leading-tight">
+            <h2 className="text-3xl md:text-5xl font-bold text-[#4f057f] leading-tight">
               Contact InsurBe and get everything you need for your move.
             </h2>
-            <p className="mt-5 text-[#05518f] text-lg md:text-2xl leading-relaxed">
+            <p className="mt-5 text-[#58058f] text-lg md:text-2xl leading-relaxed">
               We provide clear guidance for each visa step, from health
               insurance to blocked account setup, so you can focus on your
               studies.
             </p>
             <Link
               href="/learn-more"
-              className="mt-8 inline-flex items-center rounded-2xl border-2 border-[#02569d] text-[#02569d] font-bold px-6 py-3 text-lg hover:bg-[#ebf7ff] transition"
+              className="mt-8 inline-flex items-center rounded-2xl border-2 border-[#5f029d] text-[#5f029d] font-bold px-6 py-3 text-lg hover:bg-[#f7ebff] transition"
             >
               GET IN TOUCH NOW
             </Link>
           </div>
-          <div className="relative min-h-[250px] rounded-3xl overflow-hidden shadow-[0_12px_30px_rgba(0,86,157,0.14)]">
+          <div className="relative min-h-[250px] rounded-3xl overflow-hidden shadow-[0_12px_30px_rgba(95,0,157,0.14)]">
             <Image
               src="/images_assets/hero2.jpg"
               alt="Student contacting InsurBe support on her phone"
