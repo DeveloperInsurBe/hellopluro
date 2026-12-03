@@ -1,7 +1,9 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { motion, Variants } from "framer-motion";
+import ComingSoonButton from "./ComingSoonButton";
 
 // 🔥 ANIMATION VARIANTS
 const container: Variants = {
@@ -108,20 +110,18 @@ export default function HealthInsuranceSection() {
             variants={fadeUp}
             className="mt-8 flex flex-wrap items-center gap-6"
           >
-            <motion.button
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.96 }}
+            <ComingSoonButton
+              animated
               className="bg-primary hover:hover:bg-primary-dark  text-white px-6 py-3 rounded-xl shadow-md transition"
             >
               Get InsurBe Plus Package
-            </motion.button>
+            </ComingSoonButton>
 
-            <motion.button
-              whileHover={{ x: 4 }}
-              className="text-primary font-medium flex items-center gap-1"
-            >
-              Learn More About InsurBe →
-            </motion.button>
+            <Link href="/about" className="text-primary font-medium">
+              <motion.span whileHover={{ x: 4 }} className="flex items-center gap-1">
+                Learn More About InsurBe →
+              </motion.span>
+            </Link>
           </motion.div>
         </motion.div>
       </div>
