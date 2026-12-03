@@ -3,9 +3,10 @@ import { CheckCircle2, ShieldCheck, Zap, ArrowRight, Info } from "lucide-react";
 import { useRouter } from "next/navigation";
 
 const DURATIONS = [1, 3, 6, 12];
-const BUFFER = 70;
-const SETUP_FEE = 99;
-const ADMIN_FEE = 6;
+// Fees from the INSURBE / HiPay price list (valid on or after 7 July 2026)
+const BUFFER = 100;
+const SETUP_FEE = 119;
+const MONTHLY_SERVICE_FEE = 9;
 
 function useCountUp(target: number, duration = 450) {
   const [value, setValue] = useState(target);
@@ -74,8 +75,11 @@ export default function BlockedAccountSection() {
   const [leftRef, leftVisible] = useReveal();
   const [cardRef, cardVisible] = useReveal();
 
-  const required = Number(monthly) || 0;
-  const total = required + BUFFER + SETUP_FEE + ADMIN_FEE;
+  const monthlyAmount = Math.max(0, Number(monthly) || 0);
+  // Blocked amount = monthly withdrawal x number of months
+  const required = monthlyAmount * duration;
+  const serviceFees = MONTHLY_SERVICE_FEE * duration;
+  const total = required + BUFFER + SETUP_FEE + serviceFees;
   const animatedTotal = useCountUp(total);
   const durationIndex = DURATIONS.indexOf(duration);
 
@@ -149,7 +153,10 @@ export default function BlockedAccountSection() {
               Start my blocked account
               <ArrowRight size={16} />
             </button>
-            <button className="inline-flex items-center gap-[6px] border-b-[1.5px] border-[#0B1B33] bg-transparent px-0 py-1 text-[15px] font-semibold text-[#0B1B33] transition-all duration-200 hover:gap-[10px] hover:border-[#A62FF5] hover:text-[#A62FF5]">
+            <button
+              type="button"
+              onClick={() => document.getElementById("how-it-works")?.scrollIntoView({ behavior: "smooth" })}
+              className="inline-flex cursor-pointer items-center gap-[6px] border-b-[1.5px] border-[#0B1B33] bg-transparent px-0 py-1 text-[15px] font-semibold text-[#0B1B33] transition-all duration-200 hover:gap-[10px] hover:border-[#A62FF5] hover:text-[#A62FF5]">
               See how it works
             </button>
           </div>
@@ -207,8 +214,9 @@ export default function BlockedAccountSection() {
                     {DURATIONS.map((d) => (
                       <button
                         key={d}
+                        type="button"
                         onClick={() => setDuration(d)}
-                        className={`relative z-10 border-none bg-transparent text-[12.5px] font-medium transition-colors duration-200 ${
+                        className={`relative z-10 cursor-pointer border-none bg-transparent text-[12.5px] font-medium transition-colors duration-200 ${
                           duration === d ? "text-white" : "text-[#4C5C7A]"
                         }`}
                       >
@@ -232,6 +240,9 @@ export default function BlockedAccountSection() {
                       =
                     </span>
                     Required blocking amount
+                    <span className="text-[12px] text-[#8891A8]">
+                      ({fmt(monthlyAmount)} × {duration} mo)
+                    </span>
                   </span>
                   <span className="whitespace-nowrap text-[13.5px] font-medium text-[#0B1B33] sm:text-[14.5px]">
                     EUR {fmt(required)}
@@ -264,10 +275,13 @@ export default function BlockedAccountSection() {
                     <span className="w-[14px] text-[#8891A8]">
                       +
                     </span>
-                    Administrative fees
+                    Monthly service fee
+                    <span className="text-[12px] text-[#8891A8]">
+                      ({fmt(MONTHLY_SERVICE_FEE)} × {duration} mo)
+                    </span>
                   </span>
                   <span className="whitespace-nowrap text-[13.5px] font-medium text-[#0B1B33] sm:text-[14.5px]">
-                    EUR {fmt(ADMIN_FEE)}
+                    EUR {fmt(serviceFees)}
                   </span>
                 </div>
               </div>

@@ -681,8 +681,24 @@ export default function BlockedAccountApplicationFlow({
                             className="mt-0.5 h-4 w-4 rounded border-[#c9d5e7] text-primary focus:ring-primary/20"
                           />
                           <span>
-                            You agree to our <span className="text-primary underline">Terms and Conditions</span> and{" "}
-                            <span className="text-primary underline">Privacy Policy</span>.
+                            You agree to our{" "}
+                            <a
+                              href="/docs/terms-and-conditions.pdf"
+                              download="Terms-and-Conditions.pdf"
+                              className="text-primary underline hover:text-primary-dark"
+                            >
+                              Terms and Conditions
+                            </a>{" "}
+                            and{" "}
+                            <a
+                              href="/privacy-policy"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-primary underline hover:text-primary-dark"
+                            >
+                              Privacy Policy
+                            </a>
+                            .
                           </span>
                         </label>
                         {errors.acceptedTerms && <ErrorText>{errors.acceptedTerms}</ErrorText>}
