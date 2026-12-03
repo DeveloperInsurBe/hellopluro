@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { Check, Upload } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
+import { useRouter } from "next/navigation";
 
 type CustomerType = "existing" | "new" | "";
 type YesNo = "yes" | "no" | "";
@@ -143,6 +144,7 @@ export default function PreCheckClient({
   initialProduct?: "AOK" | "DAK";
 }) {
   const initialPlan = initialProduct === "AOK" ? "AOK" : "DAK";
+  const router = useRouter();
   const [phase, setPhase] = useState<Phase>("precheck");
   const [customerType, setCustomerType] = useState<CustomerType>("");
   const [wizardStep, setWizardStep] = useState(1);
@@ -239,6 +241,13 @@ export default function PreCheckClient({
     }
     if (phase === "customerType") {
       setPhase("precheck");
+      return;
+    }
+    // First step: leave the pre-check and go back to the previous page
+    if (window.history.length > 1) {
+      router.back();
+    } else {
+      router.push("/statutory-health-insurance");
     }
   };
 
@@ -625,7 +634,6 @@ export default function PreCheckClient({
           <button
             type="button"
             onClick={goBack}
-            disabled={phase === "precheck"}
             className="px-6 py-2.5 rounded-xl border border-[#e9c8ff] bg-white text-[#450b6b] font-semibold cursor-pointer transition hover:shadow-[0_6px_16px_rgba(69,11,107,0.12)] hover:-translate-y-0.5 disabled:opacity-45 disabled:cursor-not-allowed"
           >
             Back
