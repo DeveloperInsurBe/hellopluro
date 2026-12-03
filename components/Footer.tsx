@@ -117,7 +117,7 @@ export default function Footer() {
 
         {/* REGULATORY NOTICE */}
         <p className="mt-8 max-w-4xl mx-auto text-center text-xs leading-relaxed text-gray-500">
-          InsurBe is registered (registration in progress) in the REGAFI by the
+          InsurBe is (registration in progress) in the REGAFI by the
           Autorité de Contrôle Prudentiel et de Résolution (&ldquo;ACPR&rdquo;) as a
           Partner and Payment Agent of HiPay, a payment institution located at
           Headquarters: 94 rue de Villiers |{" "}
