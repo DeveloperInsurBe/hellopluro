@@ -2,7 +2,9 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { motion, Variants } from "framer-motion";
+import ComingSoonButton from "./ComingSoonButton";
 
 const steps = [
   {
@@ -51,7 +53,7 @@ export default function StepsSection() {
   const [activeStep, setActiveStep] = useState(0);
 
   return (
-    <section className="w-full bg-white py-16 md:py-24">
+    <section id="how-it-works" className="w-full bg-white py-16 md:py-24 scroll-mt-24">
       <div className="max-w-7xl mx-auto px-6">
         {/* 🔥 HEADING (SCROLL ANIMATED) */}
         <motion.div
@@ -79,13 +81,13 @@ export default function StepsSection() {
             variants={fadeUp}
             className="mt-6 flex items-center justify-center gap-6"
           >
-            <button className="bg-primary hover:hover:bg-primary-dark  text-white px-5 py-2 rounded-lg text-sm">
+            <ComingSoonButton className="bg-primary hover:hover:bg-primary-dark  text-white px-5 py-2 rounded-lg text-sm">
               Get InsurBe Plus Package
-            </button>
+            </ComingSoonButton>
 
-            <button className="text-primary text-sm font-medium">
+            <Link href="/about" className="text-primary text-sm font-medium hover:underline">
               Learn More →
-            </button>
+            </Link>
           </motion.div>
         </motion.div>
 
