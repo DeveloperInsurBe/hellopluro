@@ -169,14 +169,6 @@ export default function Navbar() {
                 </motion.button>
               )}
             </AnimatePresence>
-            {(["/"] as const).map((href, i) => {
-              const labels = ["Home"];
-              return (
-                <NavLink key={href} href={href}>
-                  {labels[i]}
-                </NavLink>
-              );
-            })}
             <div
               ref={insuranceMenuRef}
               style={{ position: "relative" }}
@@ -396,7 +388,6 @@ export default function Navbar() {
               }}
             >
               {[
-                ["/", "Home"],
                 ...SERVICE_LINKS,
                 ["/partners", "Partners"],
                 ["/about", "About"],
