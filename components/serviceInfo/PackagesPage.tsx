@@ -8,22 +8,29 @@ import ContactModal from "@/components/ContactModal";
 
 const plans = [
   {
-    name: "Visa Essentials",
-    tagline: "The documents you need for your visa appointment.",
-    features: ["Blocked account", "Visa-ready confirmation", "Travel health insurance", "Email support"],
+    name: "InsurBe Basic",
+    tagline: "Blocked account for your visa",
+    features: [
+      "Online application and identity check with Didit",
+      "Personal virtual IBAN for your blocked account",
+      "Payment in your local currency through TransferMate",
+      "Electronic blocking confirmation (Sperrbestätigung)",
+      "Monthly payouts to your own account after arrival",
+      "Support by email from application to the last payout",
+    ],
     featured: false,
   },
   {
-    name: "Study Start",
-    tagline: "Everything for your visa and university enrollment.",
-    features: ["Everything in Visa Essentials", "Statutory or private health insurance", "Enrollment insurance certificate", "Priority support"],
+    name: "InsurBe Plus",
+    tagline: "Blocked account + health insurance",
+    features: [
+      "Everything in InsurBe Basic",
+      "Statutory health insurance with a partner insurer (for example AOK or DAK), arranged by InsurBe as your insurance broker",
+      "Health insurance confirmation for your visa application",
+      "Insurance certificate for your university enrolment",
+      "Help with your health insurance card",
+    ],
     featured: true,
-  },
-  {
-    name: "Complete Care",
-    tagline: "Personal guidance from application to arrival.",
-    features: ["Everything in Study Start", "Dedicated personal advisor", "Arrival checklist & guidance", "Help with follow-up documents"],
-    featured: false,
   },
 ];
 
@@ -82,7 +89,7 @@ export default function PackagesPage() {
       {/* PLANS */}
       <section className="max-w-7xl mx-auto px-5 md:px-6 py-16 md:py-24">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 text-center">Pick the package that fits</h2>
-        <div className="mt-12 grid gap-6 lg:grid-cols-3 items-stretch">
+        <div className="mt-12 mx-auto max-w-5xl grid gap-6 md:grid-cols-2 items-stretch">
           {plans.map((plan, i) => (
             <motion.div
               key={plan.name}
@@ -96,11 +103,6 @@ export default function PackagesPage() {
                   : "bg-white border border-gray-200 text-gray-900 hover:border-primary/40"
               }`}
             >
-              {plan.featured && (
-                <span className="absolute -top-3 left-8 rounded-full bg-gray-900 px-3 py-1 text-xs font-semibold text-white">
-                  Most popular
-                </span>
-              )}
               <h3 className="text-2xl font-bold">{plan.name}</h3>
               <p className={`mt-2 ${plan.featured ? "text-white/80" : "text-gray-600"}`}>{plan.tagline}</p>
               <div className={`my-6 h-px ${plan.featured ? "bg-white/20" : "bg-gray-200"}`} />
