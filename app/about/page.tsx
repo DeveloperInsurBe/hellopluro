@@ -202,7 +202,7 @@ export default function About() {
           className="mt-10 bg-white rounded-2xl p-6 shadow-md inline-block"
         >
           <span className="text-lg font-semibold text-primary">
-            Launching in 2026 🚀
+            Launching in 2027 🚀
           </span>
         </motion.div>
       </section>
